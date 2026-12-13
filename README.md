@@ -1,14 +1,14 @@
-# MF60-Gondola
+# MF60
 
 Gondola is a 54-key PCB for the Frog Mini with a PMW3360 trackball.
 
-[QMK (myfi)](frogondola_firmware/gondola/readme.md) · [VIA](frogondola_firmware/gondola/via.json)
-
-[KiCad project](frogondola_pcb/frogondola.kicad_pro) · [Schematic](frogondola_pcb/frogondola.kicad_sch) · [PCB](frogondola_pcb/frogondola.kicad_pcb)
+| Model | KiCad | Firmware |
+| --- | --- | --- |
+| **MF60-Gondola** | [Project](KicadFiles/MF60-Gondola/frogondola.kicad_pro) · [Schematic](KicadFiles/MF60-Gondola/frogondola.kicad_sch) · [PCB](KicadFiles/MF60-Gondola/frogondola.kicad_pcb) | [QMK (myfi)](FirmwareFiles/gondola/readme.md) · [VIA](FirmwareFiles/gondola/via.json) |
 
 ## Licenses
 
 - Original hardware designs by MYFI — [MIT](LICENSE)
-- QMK firmware — [GNU GPL and file notices](frogondola_firmware/LICENSE.md)
+- QMK firmware — [GNU GPL and file notices](FirmwareFiles/LICENSE.md)
 
 Third-party materials retain their own licenses.

@@ -541,7 +541,7 @@
       "pos_files": "",
       "specctra_dsn": "",
       "step": "",
-      "svg": "../frogondola_models/",
+      "svg": "../../ModelFiles/MF60-Gondola/",
       "vrml": ""
     },
     "page_layout_descr_file": ""
