@@ -1,33 +1,39 @@
-# For PCBs designed using KiCad: https://www.kicad.org/
-# Format documentation: https://kicad.org/help/file-formats/
-
-# Temporary files
-*.000
+# Local OS and editor files
+.DS_Store
+._*
+Thumbs.db
+*~
+*.tmp
 *.bak
 *.bck
-*.kicad_pcb-bak
-*.kicad_sch-bak
-*-backups
+
+# KiCad local settings, caches and recovery files
 *.kicad_prl
-*.sch-bak
-*~
-_autosave-*
-*.tmp
+fp-info-cache
+.history/
+*-backups/
+*.000
+*-bak
 *-save.pro
 *-save.kicad_pcb
-fp-info-cache
+_autosave-*
+\#auto_saved_files\#
 ~*.lck
-\#auto_saved_files#
 
-# Netlist files (exported from Eeschema)
+# KiCad exports and fabrication tools
 *.net
-
-# Autorouter files (exported from Pcbnew)
 *.dsn
 *.ses
+netlist.ipc
+keyautoplace.log
+fabrication-toolkit-options.json
+production/
 
-# Exported BOM files
-*.xml
-*.csv
-kicadfiles/keyautoplace.log
-/kicadfiles/production
+# Build intermediates and Python caches
+.build/
+*.o
+*.d
+*.elf
+*.map
+__pycache__/
+*.pyc
