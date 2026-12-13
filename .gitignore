@@ -1,55 +1,39 @@
-# Prerequisites
-*.d
+# Local OS and editor files
+.DS_Store
+._*
+Thumbs.db
+*~
+*.tmp
+*.bak
+*.bck
 
-# Object files
+# KiCad local settings, caches and recovery files
+*.kicad_prl
+fp-info-cache
+.history/
+*-backups/
+*.000
+*-bak
+*-save.pro
+*-save.kicad_pcb
+_autosave-*
+\#auto_saved_files\#
+~*.lck
+
+# KiCad exports and fabrication tools
+*.net
+*.dsn
+*.ses
+netlist.ipc
+keyautoplace.log
+fabrication-toolkit-options.json
+production/
+
+# Build intermediates and Python caches
+.build/
 *.o
-*.ko
-*.obj
+*.d
 *.elf
-
-# Linker output
-*.ilk
 *.map
-*.exp
-
-# Precompiled Headers
-*.gch
-*.pch
-
-# Libraries
-*.lib
-*.a
-*.la
-*.lo
-
-# Shared objects (inc. Windows DLLs)
-*.dll
-*.so
-*.so.*
-*.dylib
-
-# Executables
-*.exe
-*.out
-*.app
-*.i*86
-*.x86_64
-*.hex
-
-# Debug files
-*.dSYM/
-*.su
-*.idb
-*.pdb
-
-# Kernel Module Compile Results
-*.mod*
-*.cmd
-.tmp_versions/
-modules.order
-Module.symvers
-Mkfile.old
-dkms.conf
-/frogondola_pcb/frogondola-backups
-frogondola_pcb/keyautoplace.log
-/frogondola_pcb/production
+__pycache__/
+*.pyc
