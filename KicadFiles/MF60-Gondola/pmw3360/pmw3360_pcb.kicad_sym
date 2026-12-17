@@ -85,7 +85,7 @@
     (property "Value" "PMW3360DM-T2QU" (at 0 -11.43 0)
       (effects (font (size 1.27 1.27)))
     )
-    (property "Footprint" "PMW3360_PCB:16pin‐DIP(PMW3360DM-T2QU)" (at -1.27 -17.78 0)
+    (property "Footprint" "My-Fi Footprints:TrackballHolder_34mm" (at -1.27 -17.78 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (property "Datasheet" "https://www.pixart.com/products-detail/tw/10/PMW3360DM-T2QU" (at -5.08 -20.32 0)
