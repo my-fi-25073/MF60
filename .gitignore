@@ -29,6 +29,9 @@ keyautoplace.log
 fabrication-toolkit-options.json
 production/
 
+# Housing-specific plate files
+/PlateFiles/
+
 # Build intermediates and Python caches
 .build/
 *.o
