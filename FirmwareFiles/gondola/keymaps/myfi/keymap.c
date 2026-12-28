@@ -5,6 +5,59 @@
 
 
 #include "os_detection.h"
+
+// R9..R14 feed the anodes. Turn the previous LED off before driving the next.
+static const pin_t layer_leds[] = {A15, B12, B6, A3, A2, B7};
+static bool leds_ready;
+static bool leds_suspended;
+
+static void show_layer(layer_state_t active, layer_state_t defaults) {
+    if (!leds_ready) return;
+    uint8_t layer = get_highest_layer(active | defaults);
+    for (uint8_t i = 0; i < ARRAY_SIZE(layer_leds); ++i) {
+        gpio_write_pin_low(layer_leds[i]);
+    }
+    if (!leds_suspended && layer < ARRAY_SIZE(layer_leds)) {
+        gpio_write_pin_high(layer_leds[layer]);
+    }
+}
+
+void keyboard_post_init_user(void) {
+#ifdef NKRO_ENABLE
+    // Restore NKRO once per boot. Keep runtime toggles and all other preferences.
+    if (!keymap_config.nkro) {
+        keymap_config.nkro = true;
+        eeconfig_update_keymap(&keymap_config);
+    }
+#endif
+    for (uint8_t i = 0; i < ARRAY_SIZE(layer_leds); ++i) {
+        gpio_write_pin_low(layer_leds[i]);
+        gpio_set_pin_output(layer_leds[i]);
+    }
+    leds_ready = true;
+    show_layer(layer_state, default_layer_state);
+}
+
+layer_state_t layer_state_set_user(layer_state_t state) {
+    show_layer(state, default_layer_state);
+    return state;
+}
+
+layer_state_t default_layer_state_set_user(layer_state_t state) {
+    show_layer(layer_state, state);
+    return state;
+}
+
+void suspend_power_down_user(void) {
+    leds_suspended = true;
+    show_layer(layer_state, default_layer_state);
+}
+
+void suspend_wakeup_init_user(void) {
+    leds_suspended = false;
+    show_layer(layer_state, default_layer_state);
+}
+
 enum my_keymap_layers {
     LAYER_BASE = 0,
     LAYER_LOWER,

@@ -34,7 +34,6 @@
 
 #define PMW33XX_SPI_DIVISOR 64
 #define POINTING_DEVICE_TASK_THROTTLE_MS 2
-#define FORCE_NKRO
 
 // https://docs.qmk.fm/features/pointing_device
 
