@@ -4157,7 +4157,7 @@
 			(do_not_autoplace no)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C23733.pdf"
 			(at 175.26 223.52 0)
 			(hide yes)
 			(show_name no)
@@ -4178,21 +4178,21 @@
 			(do_not_autoplace no)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Manufacturer Part Number" "CL05A475KP5NRNC"
+		(property "Manufacturer Part Number" "CL05A475MP5NRNC"
 			(at 175.26 223.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "MPN" "CL05A475KP5NRNC"
+		(property "MPN" "CL05A475MP5NRNC"
 			(at 175.26 223.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "LCSC Part Number" "C368809"
+		(property "LCSC Part Number" "C23733"
 			(at 175.26 223.52 0)
 			(hide yes)
 			(show_name no)
@@ -4201,7 +4201,7 @@
 		)
 		(property "Rating" "10V X5R" (at 175.26 223.52 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
 		(property "Package" "0402" (at 175.26 223.52 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
-		(property "LCSC" "C368809" (at 175.26 223.52 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C23733" (at 175.26 223.52 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
 		(pin "2" (uuid "acddf09f-e57b-45a6-b505-30a6a84632b0"))
 		(pin "1" (uuid "db2f21e8-96cb-4e03-8451-cc29bac37c51"))
 		(instances (project "MF60-Gondola" (path "/08852bcd-680f-4be6-8af1-42651f3c0f44" (reference "C16") (unit 1))))
@@ -4546,7 +4546,7 @@
 			(do_not_autoplace no)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C23733.pdf"
 			(at 232.41 270.51 0)
 			(hide yes)
 			(show_name no)
@@ -4567,21 +4567,21 @@
 			(do_not_autoplace no)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Manufacturer Part Number" "CL05A475KP5NRNC"
+		(property "Manufacturer Part Number" "CL05A475MP5NRNC"
 			(at 232.41 270.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "MPN" "CL05A475KP5NRNC"
+		(property "MPN" "CL05A475MP5NRNC"
 			(at 232.41 270.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "LCSC Part Number" "C368809"
+		(property "LCSC Part Number" "C23733"
 			(at 232.41 270.51 0)
 			(hide yes)
 			(show_name no)
@@ -4590,7 +4590,7 @@
 		)
 		(property "Rating" "10V X5R" (at 232.41 270.51 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
 		(property "Package" "0402" (at 232.41 270.51 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
-		(property "LCSC" "C368809" (at 232.41 270.51 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C23733" (at 232.41 270.51 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
 		(pin "1" (uuid "2dc0c87f-11e2-4a87-be12-c646905ab281"))
 		(pin "2" (uuid "dde94332-32b8-4c62-af2e-df1d028f9123"))
 		(instances (project "MF60-Gondola" (path "/08852bcd-680f-4be6-8af1-42651f3c0f44" (reference "C9") (unit 1))))
@@ -4615,7 +4615,7 @@
 			(do_not_autoplace no)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/61b8a52ad9f6bbda0838948a03e436a3.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C1538.pdf"
 			(at 350.52 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -4623,28 +4623,28 @@
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Description" "" (at 350.52 78.74 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "FH"
 			(at 350.52 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Manufacturer Part Number" "CL05B472KB5NNNC"
+		(property "Manufacturer Part Number" "0402B472K500NT"
 			(at 350.52 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "MPN" "CL05B472KB5NNNC"
+		(property "MPN" "0402B472K500NT"
 			(at 350.52 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "LCSC Part Number" "C84705"
+		(property "LCSC Part Number" "C1538"
 			(at 350.52 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -4653,7 +4653,7 @@
 		)
 		(property "Rating" "50V X7R" (at 350.52 78.74 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
 		(property "Package" "0402" (at 350.52 78.74 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
-		(property "LCSC" "C84705" (at 350.52 78.74 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C1538" (at 350.52 78.74 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
 		(pin "1" (uuid "5994aca6-f9a4-48f4-b657-3bebef3b957d"))
 		(pin "2" (uuid "476a4082-0f55-4c2a-a312-633fb7c9e80d"))
 		(instances (project "MF60-Gondola" (path "/08852bcd-680f-4be6-8af1-42651f3c0f44" (reference "C17") (unit 1))))
@@ -5202,7 +5202,7 @@
 			(do_not_autoplace no)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C15195.pdf"
 			(at 137.16 223.52 0)
 			(hide yes)
 			(show_name no)
@@ -5223,21 +5223,21 @@
 			(do_not_autoplace no)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Manufacturer Part Number" "CL05B103MB5NNNC"
+		(property "Manufacturer Part Number" "CL05B103KB5NNNC"
 			(at 137.16 223.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "MPN" "CL05B103MB5NNNC"
+		(property "MPN" "CL05B103KB5NNNC"
 			(at 137.16 223.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "LCSC Part Number" "C730430"
+		(property "LCSC Part Number" "C15195"
 			(at 137.16 223.52 0)
 			(hide yes)
 			(show_name no)
@@ -5246,7 +5246,7 @@
 		)
 		(property "Rating" "50V X7R" (at 137.16 223.52 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
 		(property "Package" "0402" (at 137.16 223.52 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
-		(property "LCSC" "C730430" (at 137.16 223.52 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C15195" (at 137.16 223.52 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
 		(pin "2" (uuid "cb2b20f6-f1d2-470d-aad2-e2963000052d"))
 		(pin "1" (uuid "dfbda878-269b-4488-8a1a-666ce051ddbd"))
 		(instances (project "MF60-Gondola" (path "/08852bcd-680f-4be6-8af1-42651f3c0f44" (reference "C13") (unit 1))))
@@ -6099,7 +6099,7 @@
 			(do_not_autoplace no)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C23733.pdf"
 			(at 162.56 223.52 0)
 			(hide yes)
 			(show_name no)
@@ -6120,21 +6120,21 @@
 			(do_not_autoplace no)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Manufacturer Part Number" "CL05A475KP5NRNC"
+		(property "Manufacturer Part Number" "CL05A475MP5NRNC"
 			(at 162.56 223.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "MPN" "CL05A475KP5NRNC"
+		(property "MPN" "CL05A475MP5NRNC"
 			(at 162.56 223.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "LCSC Part Number" "C368809"
+		(property "LCSC Part Number" "C23733"
 			(at 162.56 223.52 0)
 			(hide yes)
 			(show_name no)
@@ -6143,7 +6143,7 @@
 		)
 		(property "Rating" "10V X5R" (at 162.56 223.52 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
 		(property "Package" "0402" (at 162.56 223.52 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
-		(property "LCSC" "C368809" (at 162.56 223.52 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C23733" (at 162.56 223.52 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
 		(pin "2" (uuid "035db262-4783-42af-aa0d-b3af1e427528"))
 		(pin "1" (uuid "5b05f040-cc57-468a-be92-a63039b6735d"))
 		(instances (project "MF60-Gondola" (path "/08852bcd-680f-4be6-8af1-42651f3c0f44" (reference "C15") (unit 1))))
@@ -6757,43 +6757,43 @@
 			(do_not_autoplace no)
 			(effects (font (size 1.27 1.27) (italic yes)))
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/9d9b76789af5b670db8e123c61b358b0.pdf"
+		(property "Datasheet" "https://product.torexsemi.com/system/files/series/xc6206.pdf"
 			(at 256.54 200.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Description" "HXY XC6206P332MR, fixed 3.3 V 300 mA LDO, SOT-23"
+		(property "Description" "TOREX XC6206P332MR-G, fixed 3.3 V 200 mA LDO, SOT-23"
 			(at 256.54 200.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "MPN" "XC6206P332MR" (at 256.54 200.66 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
-		(property "Manufacturer" "HXY MOSFET"
+		(property "MPN" "XC6206P332MR-G" (at 256.54 200.66 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "TOREX"
 			(at 256.54 200.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Manufacturer Part Number" "XC6206P332MR"
+		(property "Manufacturer Part Number" "XC6206P332MR-G"
 			(at 256.54 200.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "LCSC Part Number" "C5148692"
+		(property "LCSC Part Number" "C5446"
 			(at 256.54 200.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Rating" "3.3V 300mA"
+		(property "Rating" "3.3V 200mA"
 			(at 256.54 200.66 0)
 			(hide yes)
 			(show_name no)
@@ -6801,7 +6801,7 @@
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Package" "SOT-23" (at 256.54 200.66 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
-		(property "LCSC" "C5148692" (at 256.54 200.66 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C5446" (at 256.54 200.66 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
 		(pin "2" (uuid "02203142-fc65-4621-ac97-16a4713c7278"))
 		(pin "3" (uuid "386e0f21-d01a-42ac-97cd-27b0bb722bc7"))
 		(pin "1" (uuid "fc559fc4-7f4f-4ca7-b125-4c4c970c2b56"))
@@ -9609,7 +9609,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/4200e402065cdc8d3209b2dffa8dc8cb.pdf?productCode=C413054"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C25110.pdf"
 			(at 228.6 264.16 0)
 			(hide yes)
 			(show_name no)
@@ -9631,13 +9631,13 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Panasonic" (at 228.6 264.16 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
-		(property "Manufacturer Part Number" "ERJ2RKF39R0X" (at 228.6 264.16 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
-		(property "MPN" "ERJ2RKF39R0X" (at 228.6 264.16 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
-		(property "LCSC Part Number" "C413054" (at 228.6 264.16 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "UNI-ROYAL" (at 228.6 264.16 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer Part Number" "0402WGF390JTCE" (at 228.6 264.16 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "MPN" "0402WGF390JTCE" (at 228.6 264.16 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "LCSC Part Number" "C25110" (at 228.6 264.16 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
 		(property "Package" "0402" (at 228.6 264.16 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
-		(property "Rating" "39R ±1% 100mW" (at 228.6 264.16 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
-		(property "LCSC" "C413054" (at 228.6 264.16 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "Rating" "39R ±1% 62.5mW" (at 228.6 264.16 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C25110" (at 228.6 264.16 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
 		(pin "1"
 			(uuid "a61a1409-fe2e-4f31-9d77-49cd92df5d09")
 		)
@@ -11890,7 +11890,7 @@
 			(do_not_autoplace no)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/56ee7a8aaa8e7d5af9b0640b00fc6bb3.pdf?productCode=C2894897"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/9e56b777c022540fcce7c7f67825f55e.pdf?productCode=C165948"
 			(at 346.71 214.63 0)
 			(hide yes)
 			(show_name no)
@@ -11904,14 +11904,14 @@
 			(do_not_autoplace no)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "MPN" "HC-TYPE-C-16P-01A"
+		(property "MPN" "TYPE-C-31-M-12"
 			(at 342.9 214.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "LCSC Part Number" "C2894897"
+		(property "LCSC Part Number" "C165948"
 			(at 346.71 214.63 0)
 			(hide yes)
 			(show_name no)
@@ -11926,21 +11926,21 @@
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Rating" "20V" (at 346.71 214.63 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
-		(property "Manufacturer" "HCTL"
+		(property "Manufacturer" "Korean Hroparts Elec"
 			(at 346.71 214.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Manufacturer Part Number" "HC-TYPE-C-16P-01A"
+		(property "Manufacturer Part Number" "TYPE-C-31-M-12"
 			(at 346.71 214.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "LCSC" "C2894897" (at 342.9 214.63 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C165948" (at 342.9 214.63 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
 		(pin "B7" (uuid "9c7da53e-318d-40b4-80f4-4563711a36b0"))
 		(pin "A9" (uuid "290d834b-c75b-4ece-ad95-483c6ebc6bfa"))
 		(pin "B9" (uuid "fd5b63dd-7551-471a-90b3-3551452fe7f4"))
@@ -17192,7 +17192,7 @@
 			(do_not_autoplace no)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/3ac5aea2c6d0ef59e7c328983fdc1e52.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C26083.pdf"
 			(at 350.52 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -17200,28 +17200,28 @@
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Description" "" (at 350.52 73.66 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
-		(property "Manufacturer" "VISHAY"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 350.52 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Manufacturer Part Number" "CRCW04021M00FKED"
+		(property "Manufacturer Part Number" "0402WGF1004TCE"
 			(at 350.52 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "MPN" "CRCW04021M00FKED"
+		(property "MPN" "0402WGF1004TCE"
 			(at 350.52 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "LCSC Part Number" "C482082"
+		(property "LCSC Part Number" "C26083"
 			(at 350.52 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -17230,7 +17230,7 @@
 		)
 		(property "Rating" "1%" (at 350.52 73.66 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
 		(property "Package" "0402" (at 350.52 73.66 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
-		(property "LCSC" "C482082" (at 350.52 73.66 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C26083" (at 350.52 73.66 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
 		(pin "1" (uuid "ad18fd80-c620-4223-b038-f25eada53e0b"))
 		(pin "2" (uuid "ee4a0c06-0e8e-4042-ae48-5796060a67ff"))
 		(instances (project "MF60-Gondola" (path "/08852bcd-680f-4be6-8af1-42651f3c0f44" (reference "R8") (unit 1))))
