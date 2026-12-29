@@ -1,6 +1,15 @@
 # MF60-HappyBite
 
-Build the VIA firmware and load the [VIA v3 definition](via.json) for remapping. The default firmware uses the same initial keymap without VIA. The firmware targets STM32F072CBT6 with the STM32 DFU bootloader. USB VID 0x4D46 and PID 0x4842 encode MF and HB.
+**Build `default` or `via` for the current PCB.** Both use the [VIA v3 definition](via.json), the same initial keymap and STM32F072CBT6 with the STM32 DFU bootloader. USB VID 0x4D46 and PID 0x4842 encode MF and HB.
+
+| Signal | GPIO, in order |
+| --- | --- |
+| ROW0 to ROW4 | PA15, PA9, PA8, PB12, PF1 |
+| COL0 to COL7 | PB11, PB10, PB2, PB1, PB0, PA7, PA6, PA5 |
+| COL8 to COL14 | PB15, PA10, PB7, PB6, PB5, PB4, PB3 |
+| Esc LED, Caps LED | PB13, PB14 |
+
+These pins match the current [KiCad design](../../KicadFiles/MF60-HappyBite/).
 
 ## Controls
 
@@ -24,7 +33,7 @@ For hardware DFU, hold Boot while pressing and releasing Reset, then release Boo
 
 The [matrix KLE](../../OtherFiles/MF60-HappyBite/HappyBite-layout.json) uses the switch geometry from 770f1b8. The matrix is 5 × 15, COL2ROW. Its 76 switch positions use 66 distinct addresses. Alternative footprints sharing the same address are mutually exclusive. Keymap arguments include all alternative-only addresses, so the physical size of the selected layout can be smaller.
 
-Use this firmware with PCB cc5685c5 and schematic b81ee0a3. The revised routing uses PC13 for COL3 and PB9, PB8, PB7 and PB6 for COL7 through COL10. Earlier firmware for PCB ce74ccfa uses different pins and will miss keys on this revision.
+Firmware built for earlier schematics uses different pins and will miss keys on the current PCB.
 
 VIA exposes Backspace, Enter, Caps Lock, left Shift, right Shift and Space choices. Select the installed keycaps. The default choices are 2U Backspace, ANSI, full Caps, 2.25U left Shift, 2.75U right Shift and 6U Space. The drawing shows all four breakaway keys. Removing a tab leaves its position unused and does not renumber other keys.
 
@@ -46,6 +55,6 @@ qmk compile -kb myfi/happybite -km default
 qmk compile -kb myfi/happybite -km via
 ```
 
-The two commands produce `myfi_happybite_default.bin` and `myfi_happybite_via.bin` in the QMK build output. Use the file matching the desired keymap. The binaries are local build artifacts.
+Use the local build artifact `myfi_happybite_<keymap>.bin` for the selected keymap.
 
-PF0/PF1 are columns, so HSE stays off. USB uses HSI48 synchronized to USB frames. PA14 is ROW0 and shares the SWCLK function during debug. The two LEDs use PA6 (Esc) and PB0 (Caps). Physical switch operation, LED brightness, USB enumeration, bootloader entry and VIA persistence still need a hardware test.
+PF1 is ROW4, so HSE stays off. USB uses HSI48 synchronized to USB frames. PA13 and PA14 are unused and stay available for SWD debugging. Physical switch operation, LED brightness, USB enumeration, bootloader entry and VIA persistence still need a hardware test.
