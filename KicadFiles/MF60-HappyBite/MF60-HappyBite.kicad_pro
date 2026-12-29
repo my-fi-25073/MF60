@@ -80,10 +80,6 @@
           "승인된 HRO TYPE-C-31-M-12 실드 패드 · 동박 0.025 mm 돌출, 도금 슬롯 0.175 mm 안쪽"
         ],
         [
-          "courtyards_overlap|101200000|106192548|8522389f-50bd-5a19-a687-118a5914fb7c|cb070c40-5378-5331-87ec-89b6a97ab9a0",
-          "registered 02354c74bc98 S70 / S71 · 서로 다른 스테빌라이저의 비도금 홀과 조립 영역"
-        ],
-        [
           "courtyards_overlap|153587500|94205000|3c6a4c08-0d65-5f0c-b1fe-43b5b43227fe|4f9a564f-f908-5964-9f4b-8926a8a1e861",
           "registered d00e314b88d3 MX71 / MX70 · 같은 COL·다이오드의 대체 MX"
         ],
@@ -160,8 +156,20 @@
           "registered 80b6e4b5dbf6 MX74 / MX73 · 다른 주소의 선택 MX"
         ],
         [
+          "hole_clearance|25000000|82150000|4245b02d-8681-5df8-a106-79518d9b7722|f1b92f8f-30c1-5aff-a8ec-7879dd93e431",
+          "registered 61f2e0b753af MX48 / MX47 · MX 스위치 쌍"
+        ],
+        [
+          "hole_clearance|27381250|63100000|f56ba33b-0ade-56ea-bd52-c9c472a17bb8|31fffa0c-3363-5a14-9c70-c61f890a7811",
+          "registered ee29850b65b4 MX33 / MX32 · MX 스위치 쌍"
+        ],
+        [
           "hole_clearance|281063750|41668750|94e64c38-3a36-53ff-bdbf-7f9e640d3890|9334b853-dbe7-53e9-ba2d-235d1158e1ff",
           "registered 44b73f450279 MX30 / S31 · 선택 MX와 스테빌라이저"
+        ],
+        [
+          "hole_clearance|286937500|75165000|bb9c9eee-3761-5feb-b7bc-d650b05177e1|34b38b9f-5b1a-55d6-b312-a7b26c0aaa98",
+          "registered 036b3d9fcd26 MX65 / S64 · 선택 MX와 스테빌라이저"
         ],
         [
           "hole_clearance|294081250|18015000|c717d553-55b8-505e-a500-d63e2a37d38a|22bd9d09-93fb-5806-8a9f-5a97ba24d836",
@@ -170,6 +178,10 @@
         [
           "hole_clearance|46431250|82150000|9958b11f-d62d-5640-b0c3-0559e5fd78c1|ac818378-6507-58e9-9c79-df6da23fbae8",
           "registered 101d71e03cb4 MX51 / MX50 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "hole_clearance|48812500|75165000|15a4e862-8f40-5a92-8ba5-61f7f6b55b2a|deb8c31f-040f-5d3b-b9ee-182f0a181508",
+          "registered 60bfd7962779 MX50 / S49 · 선택 MX와 스테빌라이저"
         ],
         [
           "hole_to_hole|153270000|101200000|70f4d4c2-3fae-5e16-a04b-68428d50bc3f|a0b90a89-28df-528e-9b03-cfcb621eae7c",
@@ -256,8 +268,8 @@
           "registered a7197a67bdbe MX15 / MX16 · MX 스위치 쌍"
         ],
         [
-          "hole_to_hole|289318750|53575000|60a049f7-b063-5590-9489-0bf27df3e804|c2832f8f-2847-518c-abff-103ceb5fae34",
-          "registered 387095d59e58 MX31 / S46 · 선택 MX와 스테빌라이저"
+          "hole_to_hole|289318750|53575000|32bc655e-3919-5de5-b3ca-52ce4550a241|60a049f7-b063-5590-9489-0bf27df3e804",
+          "registered 3578423ad20c S46 / MX31 · 선택 MX와 스테빌라이저"
         ],
         [
           "hole_to_hole|291700000|82150000|16b3b186-f926-53be-a342-d4b17b2541c5|be5ceab0-2cdc-5670-803c-175e3b092e61",
@@ -266,6 +278,10 @@
         [
           "hole_to_hole|294240000|19920000|22bd9d09-93fb-5806-8a9f-5a97ba24d836|c717d553-55b8-505e-a500-d63e2a37d38a",
           "registered 1be48d60169c S15 / MX16 · 선택 MX와 스테빌라이저"
+        ],
+        [
+          "hole_to_hole|294398750|53575000|32bc655e-3919-5de5-b3ca-52ce4550a241|499033b7-3664-54c7-b26b-5fd123577838",
+          "registered 0d6da189d9b5 S46 / MX31 · 선택 MX와 스테빌라이저"
         ],
         [
           "hole_to_hole|30080000|82150000|6efd9e11-a867-52fb-b10e-bcfe832b8078|c7695669-d921-5ddc-9b69-096a4a6385df",
@@ -312,22 +328,6 @@
           "registered c15c6d1322b0 MX51 / MX50 · MX 스위치 쌍"
         ],
         [
-          "holes_co_located|101200000|108185000|4a7b86a7-275d-5e6f-8ea6-7389508df1d4|8f3046ff-69b2-5081-a4e7-f84a160568f4",
-          "S70 / S71 · 6U·7U 택일 공용 좌측 스테빌라이저 홀"
-        ],
-        [
-          "holes_co_located|101200000|92945000|5887dd66-0eb5-50ae-901b-bc8d48d5f70f|dc6239f4-8fe3-5320-b504-9830cd66cef6",
-          "S70 / S71 · 6U·7U 택일 공용 좌측 스테빌라이저 홀"
-        ],
-        [
-          "npth_inside_courtyard|101200000|108185000|4a7b86a7-275d-5e6f-8ea6-7389508df1d4|8522389f-50bd-5a19-a687-118a5914fb7c",
-          "registered 20276be4bbd8 S71 / S70 · 서로 다른 스테빌라이저의 비도금 홀과 조립 영역"
-        ],
-        [
-          "npth_inside_courtyard|101200000|108185000|8f3046ff-69b2-5081-a4e7-f84a160568f4|cb070c40-5378-5331-87ec-89b6a97ab9a0",
-          "registered fad8adc57631 S70 / S71 · 서로 다른 스테빌라이저의 비도금 홀과 조립 영역"
-        ],
-        [
           "npth_inside_courtyard|153270000|101200000|70f4d4c2-3fae-5e16-a04b-68428d50bc3f|4f9a564f-f908-5964-9f4b-8926a8a1e861",
           "registered 76d91712f903 MX71 / MX70 · 같은 COL·다이오드의 대체 MX"
         ],
@@ -340,12 +340,12 @@
           "registered ce2de0b1a8a1 MX47 / MX48 · 같은 COL·다이오드의 대체 MX"
         ],
         [
-          "npth_inside_courtyard|215500000|108185000|c3d7816a-a131-52b4-8df7-ed8b2be9a438|09c82947-cade-5160-bc89-dc92c0237860",
-          "registered 5a0fc5a6e742 S71 / MX72 · 선택 MX와 스테빌라이저"
+          "npth_inside_courtyard|215500000|108185000|a140f6ce-ca21-4262-b5ca-93ba58b6999c|09c82947-cade-5160-bc89-dc92c0237860",
+          "registered 93a309edd373 S71 / MX72 · 선택 MX와 스테빌라이저"
         ],
         [
-          "npth_inside_courtyard|215500000|92945000|b1ae629f-1616-538f-a145-3e58fb9a2ff0|09c82947-cade-5160-bc89-dc92c0237860",
-          "registered 8f3d785ad1ee S71 / MX72 · 선택 MX와 스테빌라이저"
+          "npth_inside_courtyard|215500000|92945000|73a8be3a-9960-4e71-86d9-56430d3e2975|09c82947-cade-5160-bc89-dc92c0237860",
+          "registered f5e10fae4c3e S71 / MX72 · 선택 MX와 스테빌라이저"
         ],
         [
           "npth_inside_courtyard|22301250|82150000|1d19b803-cfdf-54f1-b3da-464029241cbd|c3bb8616-4e08-5594-9b53-0446fb13297b",
@@ -420,12 +420,12 @@
           "registered f02d4d0526d0 MX63 / MX62 · 다른 주소의 선택 MX"
         ],
         [
-          "npth_inside_courtyard|267887500|56115000|e3d00147-e162-57ea-b3f4-51d410d182aa|4b5c352e-3313-56bf-be0a-31a60b5537c6",
-          "registered 185c0a7992b8 S46 / MX45 · 선택 MX와 스테빌라이저"
+          "npth_inside_courtyard|267887500|54845000|32f077ad-7bf7-59b0-9672-a607f5625c29|4b5c352e-3313-56bf-be0a-31a60b5537c6",
+          "registered e8330eead696 S46 / MX45 · 선택 MX와 스테빌라이저"
         ],
         [
-          "npth_inside_courtyard|267887500|71355000|32bc655e-3919-5de5-b3ca-52ce4550a241|4b5c352e-3313-56bf-be0a-31a60b5537c6",
-          "registered 9dd36276013b S46 / MX45 · 선택 MX와 스테빌라이저"
+          "npth_inside_courtyard|267887500|70085000|c2832f8f-2847-518c-abff-103ceb5fae34|4b5c352e-3313-56bf-be0a-31a60b5537c6",
+          "registered c9dce70cff5e S46 / MX45 · 선택 MX와 스테빌라이저"
         ],
         [
           "npth_inside_courtyard|269951250|82150000|645487c7-c7e6-5458-a406-1120d128db4d|fe8627a6-e98c-5747-a38a-60470641e819",
@@ -520,16 +520,12 @@
           "registered d4c5fcfaa90a MX15 / MX16 · 같은 COL·다이오드의 대체 MX"
         ],
         [
-          "npth_inside_courtyard|289318750|53575000|60a049f7-b063-5590-9489-0bf27df3e804|b3602307-1ec9-5897-8d2b-2fe6b29d9e9c",
-          "registered 2a3d2cba353b MX31 / S46 · 선택 MX와 스테빌라이저"
-        ],
-        [
           "npth_inside_courtyard|289636250|82150000|16b3b186-f926-53be-a342-d4b17b2541c5|3094fe00-91a3-5c8e-ab1d-0373ef2933ef",
           "registered f71ef0db2f28 MX65 / MX66 · 다른 주소의 선택 MX"
         ],
         [
-          "npth_inside_courtyard|291700000|56115000|c2832f8f-2847-518c-abff-103ceb5fae34|3ba08c05-bda0-5c10-a95a-13773b1cbf75",
-          "registered aa2893a080a7 S46 / MX31 · 선택 MX와 스테빌라이저"
+          "npth_inside_courtyard|291700000|54845000|32bc655e-3919-5de5-b3ca-52ce4550a241|3ba08c05-bda0-5c10-a95a-13773b1cbf75",
+          "registered 2e3891722dc6 S46 / MX31 · 선택 MX와 스테빌라이저"
         ],
         [
           "npth_inside_courtyard|291700000|82150000|be5ceab0-2cdc-5670-803c-175e3b092e61|8a114062-58c3-5d3f-9bee-64fc2db7e6b5",
