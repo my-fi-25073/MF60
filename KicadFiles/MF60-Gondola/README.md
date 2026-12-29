@@ -6,4 +6,4 @@
 
 ## Render
 
-![MF60-Gondola PCB, front, back and angled views](https://cdn.jsdelivr.net/gh/my-fi-25073/MF60@de4befc6c7dfb01a19c221e2f85565b23d73a0b8/images/MF60-Gondola-render.png)
+![MF60-Gondola PCB, front, back and angled views](https://cdn.jsdelivr.net/gh/my-fi-25073/MF60@d1a564e655eb03f9be5fe786f207521e9d69a509/images/MF60-Gondola-render.png)
