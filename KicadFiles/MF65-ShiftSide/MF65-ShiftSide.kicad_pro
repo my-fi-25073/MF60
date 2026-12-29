@@ -1,0 +1,1945 @@
+{
+  "board": {
+    "3dviewports": [],
+    "design_settings": {
+      "defaults": {
+        "apply_defaults_to_fp_barcodes": false,
+        "apply_defaults_to_fp_dimensions": false,
+        "apply_defaults_to_fp_fields": false,
+        "apply_defaults_to_fp_shapes": false,
+        "apply_defaults_to_fp_text": false,
+        "board_outline_line_width": 0.05,
+        "copper_line_width": 0.2,
+        "copper_text_italic": false,
+        "copper_text_size_h": 1.5,
+        "copper_text_size_v": 1.5,
+        "copper_text_thickness": 0.3,
+        "copper_text_upright": false,
+        "courtyard_line_width": 0.05,
+        "dimension_precision": 4,
+        "dimension_units": 3,
+        "dimensions": {
+          "arrow_length": 1270000,
+          "extension_offset": 500000,
+          "keep_text_aligned": true,
+          "suppress_zeroes": true,
+          "text_position": 0,
+          "units_format": 0
+        },
+        "fab_line_width": 0.1,
+        "fab_text_italic": false,
+        "fab_text_size_h": 1.0,
+        "fab_text_size_v": 1.0,
+        "fab_text_thickness": 0.15,
+        "fab_text_upright": false,
+        "other_line_width": 0.1,
+        "other_text_italic": false,
+        "other_text_size_h": 1.0,
+        "other_text_size_v": 1.0,
+        "other_text_thickness": 0.15,
+        "other_text_upright": false,
+        "pads": {
+          "drill": 0.8,
+          "height": 1.27,
+          "width": 2.54
+        },
+        "silk_line_width": 0.1,
+        "silk_text_italic": false,
+        "silk_text_size_h": 1.0,
+        "silk_text_size_v": 1.0,
+        "silk_text_thickness": 0.1,
+        "silk_text_upright": false,
+        "zones": {
+          "border_display_style": 2,
+          "border_hatch_pitch": 0.5,
+          "corner_radius": 0.0,
+          "corner_smoothing": 0,
+          "fill_mode": 0,
+          "hatch_gap": 1.5,
+          "hatch_orientation": 0.0,
+          "hatch_smoothing_level": 0,
+          "hatch_smoothing_value": 0.1,
+          "hatch_thickness": 1.0,
+          "min_clearance": 0.5,
+          "min_island_area": 10.0,
+          "min_thickness": 0.25,
+          "pad_connection": 1,
+          "remove_islands": 0,
+          "thermal_relief_gap": 0.5,
+          "thermal_relief_spoke_width": 0.5
+        }
+      },
+      "diff_pair_dimensions": [],
+      "drc_exclusions": [
+        [
+          "courtyards_overlap|153587500|94205000|30ce1ea6-bbc9-4830-9ee2-a99551e9dcea|7f66a6f7-497a-48e2-9a4a-8bd7b739ea32",
+          "registered 5b7c3ae29ffa MX79 / MX80 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "courtyards_overlap|241693750|94205000|1f807c79-7c3b-4d60-ad74-9124ba98fcfb|2b780748-0b75-4149-9cb8-7370bf68ddf9",
+          "registered ce9bc586474c MX85 / MX84 · 다른 주소의 선택 MX"
+        ],
+        [
+          "courtyards_overlap|26190625|75155000|634a1a41-74cf-4b50-ba18-6bfbff9fb521|6e8717e7-7e84-4e05-b098-e52cd47b3c60",
+          "registered a02c2fa084b1 MX54 / MX55 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "courtyards_overlap|261934375|75155000|77eb510c-f0ff-4992-a683-90718e382522|c4f7ccd1-22df-469a-8eea-15dae5ad4b74",
+          "registered 9dd9c11d9689 MX70 / MX69 · 다른 주소의 선택 MX"
+        ],
+        [
+          "courtyards_overlap|270268750|75155000|5ab0cd74-9ee7-4c56-9451-cebd570f7406|77eb510c-f0ff-4992-a683-90718e382522",
+          "registered 80f80491fa9b MX71 / MX70 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "courtyards_overlap|273840625|56105000|5e27ac2b-5573-4562-9587-301fd5a19f18|dc6fece0-2699-4eb7-9626-22e84273af46",
+          "registered f4507919d2cb MX50 / MX51 · 다른 주소의 선택 MX"
+        ],
+        [
+          "courtyards_overlap|275031250|94205000|047f21b2-04e8-4725-b884-06e1170aac9f|7fe5ff6e-bf5f-4727-aae7-e25b4d81b39c",
+          "registered 847072099972 MX86 / MX87 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "courtyards_overlap|277412500|18005000|3ee78bc8-6713-4889-a983-c144d084569b|9c36b68c-0988-4a3d-a65e-c741fe343bb9",
+          "registered dcd0c8bd194f MX15 / MX14 · 다른 주소의 선택 MX"
+        ],
+        [
+          "courtyards_overlap|282323750|56105000|409e281d-141a-4626-91e7-5cddc015896b|dc6fece0-2699-4eb7-9626-22e84273af46",
+          "registered 1563ca8edc91 MX34 / MX51 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "courtyards_overlap|284556250|37055000|61b20340-5144-41da-a334-4c02919c7734|daf6303e-2b9f-43e4-8175-23736092e192",
+          "registered c212af555eb3 MX32 / MX33 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "courtyards_overlap|286937500|18005000|1f8f99b6-f1a5-4e0e-bd6d-8afd8f2147b6|3ee78bc8-6713-4889-a983-c144d084569b",
+          "registered d1e1d81784b2 MX16 / MX15 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "courtyards_overlap|289170000|46580000|409e281d-141a-4626-91e7-5cddc015896b|61b20340-5144-41da-a334-4c02919c7734",
+          "registered 77b1d3c9abae MX34 / MX32 · 다른 주소의 선택 MX"
+        ],
+        [
+          "courtyards_overlap|291848750|56105000|409e281d-141a-4626-91e7-5cddc015896b|f07df197-f226-499a-8384-1e909eb64a44",
+          "registered f0f6108b8833 MX34 / MX52 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "courtyards_overlap|292890625|75155000|1c075f3c-cd92-4fb8-8e36-92cfb1360dce|8b0f0ade-90aa-4b0a-902f-d5134c97a9dc",
+          "registered 5b5fa6c72146 MX73 / MX72 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "courtyards_overlap|293932500|46580000|409e281d-141a-4626-91e7-5cddc015896b|daf6303e-2b9f-43e4-8175-23736092e192",
+          "registered 679b9c60b352 MX34 / MX33 · 다른 주소의 선택 MX"
+        ],
+        [
+          "courtyards_overlap|296462500|18005000|1f8f99b6-f1a5-4e0e-bd6d-8afd8f2147b6|95995664-bb01-4a01-b99c-95b14261d6d5",
+          "registered 036c8dab6b70 MX16 / MX17 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "courtyards_overlap|29762500|56105000|17695367-2539-4fd5-bd71-f486611fe19b|9511e37c-c93a-48a6-bd88-dce9a528421d",
+          "registered 55e43417e8cf MX37 / MX38 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "courtyards_overlap|304796875|56105000|33861d4c-f0f0-48f9-8e6e-8d2fadcb7cee|f07df197-f226-499a-8384-1e909eb64a44",
+          "registered c6216d4c788e MX53 / MX52 · 다른 주소의 선택 MX"
+        ],
+        [
+          "courtyards_overlap|305987500|18005000|649b0f84-f1f2-4a76-a515-f417186af534|95995664-bb01-4a01-b99c-95b14261d6d5",
+          "registered 45e6d1008952 MX18 / MX17 · 다른 주소의 선택 MX"
+        ],
+        [
+          "courtyards_overlap|308368750|37055000|37c8bafc-8b79-4ee8-87a8-943a2c9b4a74|97c50692-41a0-4b30-9258-0b3c06212b38",
+          "registered d81cb1f31c3c MX35 / MX36 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "courtyards_overlap|308368750|94205000|d38488de-867f-4c42-88f5-c61f7e287f6b|f8b903ba-f60d-4c4f-bcfd-b305756f3fa3",
+          "registered f9f295e0aeda MX90 / MX89 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "courtyards_overlap|30953125|75155000|634a1a41-74cf-4b50-ba18-6bfbff9fb521|7270b453-d058-4097-8d2d-898eb12a100c",
+          "registered 945d475551e1 MX54 / MX56 · 다른 주소의 선택 MX"
+        ],
+        [
+          "courtyards_overlap|32143750|75155000|6e8717e7-7e84-4e05-b098-e52cd47b3c60|7270b453-d058-4097-8d2d-898eb12a100c",
+          "registered b2bf9e1dda8b MX55 / MX56 · 다른 주소의 선택 MX"
+        ],
+        [
+          "courtyards_overlap|41668750|75155000|7270b453-d058-4097-8d2d-898eb12a100c|8c11e824-763a-41b9-a71e-9452dfdc971e",
+          "registered 0d7f0ee1a36f MX56 / MX57 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "courtyards_overlap|42859375|75155000|7270b453-d058-4097-8d2d-898eb12a100c|d4ad5cce-716c-4834-b6d3-5c3e9e536a15",
+          "registered e34e5a132660 MX56 / MX58 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "courtyards_overlap|47621875|75155000|8c11e824-763a-41b9-a71e-9452dfdc971e|d4ad5cce-716c-4834-b6d3-5c3e9e536a15",
+          "registered 8f84eeaa7100 MX57 / MX58 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "hole_clearance|239312500|101200000|a0a9ec2d-5c9b-446b-b98b-84690140172b|2c0fd297-3a81-4c38-a30f-275b36e58df9",
+          "registered 87132aa80fdb MX85 / MX84 · 다른 주소의 선택 MX"
+        ],
+        [
+          "hole_clearance|27381250|63100000|7ac1d4c9-0b8d-45b9-9de3-1329af51934d|4d66fcaa-028f-43b2-9518-0d4142dafa32",
+          "registered 759ea8d503f4 MX38 / MX37 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "hole_clearance|282175000|44050000|626472d8-6fdd-4811-b007-cb59a67809f6|ce49c89b-f1a6-4fb1-b984-a937b6c627a8",
+          "registered 78b3b373854a MX33 / MX32 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "hole_clearance|291700000|82150000|3ec66921-5219-42de-b389-85dd72571426|dce2c28b-32eb-40e5-b57c-886cedaa6071",
+          "registered 70f15e53618d MX73 / MX72 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "hole_clearance|294081250|18015000|841e5f16-5630-4aac-b1b7-d06e20e02969|05bd79e4-7e3c-457d-afc5-03903cf320ef",
+          "registered 0fb5c6d9bc6e MX16 / S15 · 선택 MX와 스테빌라이저"
+        ],
+        [
+          "hole_clearance|305987500|101200000|7938fbac-4219-44b3-bd70-10cd080f4ae8|97a28128-26d7-40cf-aa8a-ab7007fa1aeb",
+          "registered eb6c625bbd34 MX90 / MX89 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "hole_clearance|313131250|18015000|aaf1670b-b7d1-4dcd-9666-a5e331a72659|029a7bc2-6972-4eac-8ffc-aae58f53a52c",
+          "registered eca99a32e43f MX18 / S15 · 선택 MX와 스테빌라이저"
+        ],
+        [
+          "hole_clearance|46431250|82150000|617239e8-b6c0-4b02-a56f-f7e9e7fd491a|18d906e5-9b38-4b42-a5f0-97891695ad35",
+          "registered d868a6c122da MX58 / MX57 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "hole_to_hole|153905000|101200000|27626713-ceff-4e7e-aab5-0435ff9792d3|cd8e96d8-afcc-4f7b-93e1-43cc9c43c66a",
+          "registered cc890c0563d1 MX80 / MX79 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "hole_to_hole|238995000|101200000|2c0fd297-3a81-4c38-a30f-275b36e58df9|c658474e-72a0-4fbc-a728-72493cbef7db",
+          "registered a48f525fac1a MX84 / MX85 · 다른 주소의 선택 MX"
+        ],
+        [
+          "hole_to_hole|240265000|98660000|2c0fd297-3a81-4c38-a30f-275b36e58df9|a0a9ec2d-5c9b-446b-b98b-84690140172b",
+          "registered 3b4ec1ddce7c MX84 / MX85 · 다른 주소의 선택 MX"
+        ],
+        [
+          "hole_to_hole|244075000|101200000|1c7388b3-b9f1-455b-b6cc-b6fc54c0f7af|358a8830-4a65-444e-b5fa-cb6af3058db0",
+          "registered c65dd5f90830 MX84 / MX85 · 다른 주소의 선택 MX"
+        ],
+        [
+          "hole_to_hole|25000000|82150000|373a1e6b-111e-4df3-8e5a-c6846c97cf2e|f8895263-d9db-4fea-88f2-eb675e59be51",
+          "registered 25814bf38a24 MX55 / MX54 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "hole_to_hole|25000000|82150000|56defa43-6f40-4851-a2be-dc1bc793b25b|f8895263-d9db-4fea-88f2-eb675e59be51",
+          "registered fbde29542f5f MX55 / MX54 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "hole_to_hole|25000000|82150000|85f56219-36bd-4234-8f68-eca45c0ae01b|f8895263-d9db-4fea-88f2-eb675e59be51",
+          "registered e633e6b992b0 MX55 / MX54 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "hole_to_hole|260426250|82150000|72ec2976-cf8f-4421-9efa-39c8ab9bd61b|cdceb2a9-e5d7-47d2-aac0-615c42a3a8bd",
+          "registered 208b6ed8c74a MX69 / MX70 · 다른 주소의 선택 MX"
+        ],
+        [
+          "hole_to_hole|265506250|82150000|0dbcec70-ef8e-4146-bf83-0f2cc6b5d171|e537e1f0-dd94-4afb-ac4c-290114611c14",
+          "registered 0ed573683c36 MX70 / MX69 · 다른 주소의 선택 MX"
+        ],
+        [
+          "hole_to_hole|269951250|82150000|833395e8-e40b-4b22-937d-cfa7cddd6e20|976369c4-227f-4e8e-9fe9-8895eb488d90",
+          "registered e7e2d6ebe3ea MX70 / MX71 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "hole_to_hole|272650000|101200000|6065d099-8598-4056-ab68-263be8d59dc8|c7f1dfc5-d1dc-4909-90fb-d2769c1290d4",
+          "registered 6ba20c9d5cd4 MX87 / MX86 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "hole_to_hole|272650000|101200000|bcb3e4ba-6f52-4a7c-807a-b19012db2aa6|c7f1dfc5-d1dc-4909-90fb-d2769c1290d4",
+          "registered f794d6f2e49f MX87 / MX86 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "hole_to_hole|272967500|63100000|a7572176-4df4-4c47-a2dd-6a297e041248|ed417969-adf3-4e39-8951-422b18f9980a",
+          "registered aec509ef3af5 MX50 / MX51 · 다른 주소의 선택 MX"
+        ],
+        [
+          "hole_to_hole|27381250|63100000|1a0db6e2-a4f5-42a6-bd8a-96256076bc1d|4d66fcaa-028f-43b2-9518-0d4142dafa32",
+          "registered 9c0e2f1b09f1 MX38 / MX37 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "hole_to_hole|27381250|63100000|4d66fcaa-028f-43b2-9518-0d4142dafa32|7ac1d4c9-0b8d-45b9-9de3-1329af51934d",
+          "registered e5c01775dde5 MX37 / MX38 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "hole_to_hole|277095000|25000000|bc0852c6-42ad-482f-a291-3995b9eb6643|e49f4517-a353-4a48-b20b-96e4c45b36f5",
+          "registered ddf9d74aadb9 MX15 / MX14 · 다른 주소의 선택 MX"
+        ],
+        [
+          "hole_to_hole|277730000|101200000|5f54c8da-3840-4d93-a75e-a31a69284260|ca89250f-028b-42c2-94d2-f9b9007e859f",
+          "registered 9ab8094e28ca MX87 / MX86 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "hole_to_hole|281063750|41668750|626472d8-6fdd-4811-b007-cb59a67809f6|cc785c2f-338e-4869-a34b-b0042b8670fd",
+          "registered 1e348af17fae MX33 / S34 · 선택 MX와 스테빌라이저"
+        ],
+        [
+          "hole_to_hole|281063750|41668750|6a3e9bc1-d2c8-4845-a356-190b37fd966c|cc785c2f-338e-4869-a34b-b0042b8670fd",
+          "registered 612523746303 MX32 / S34 · 선택 MX와 스테빌라이저"
+        ],
+        [
+          "hole_to_hole|281063750|41668750|864125c9-6152-4505-88b3-21b746d490d3|cc785c2f-338e-4869-a34b-b0042b8670fd",
+          "registered ee1022707d43 MX33 / S34 · 선택 MX와 스테빌라이저"
+        ],
+        [
+          "hole_to_hole|281063750|41668750|cc785c2f-338e-4869-a34b-b0042b8670fd|ce49c89b-f1a6-4fb1-b984-a937b6c627a8",
+          "registered 1a839e207725 S34 / MX32 · 선택 MX와 스테빌라이저"
+        ],
+        [
+          "hole_to_hole|281063750|65481250|285f6ea5-e706-445e-ba2f-0228b1449b6e|576cd393-e0dc-4b78-8972-f7fa549d6b87",
+          "registered c68739942ead S34 / MX51 · 선택 MX와 스테빌라이저"
+        ],
+        [
+          "hole_to_hole|282175000|44050000|626472d8-6fdd-4811-b007-cb59a67809f6|ce49c89b-f1a6-4fb1-b984-a937b6c627a8",
+          "registered 2ccac22f2e27 MX33 / MX32 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "hole_to_hole|282175000|44050000|864125c9-6152-4505-88b3-21b746d490d3|ce49c89b-f1a6-4fb1-b984-a937b6c627a8",
+          "registered f6493e390dc0 MX33 / MX32 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "hole_to_hole|284238750|53575000|0115662c-e2f8-434d-9891-c9ed6e411154|e5d0b3d3-e8af-4040-978a-6137b309365e",
+          "registered df882269d764 S52 / MX34 · MX 관통 패드·홀과 다른 홀"
+        ],
+        [
+          "hole_to_hole|286620000|25000000|3577ff7b-681d-4e9c-9b78-99233ca6b295|d5635f80-9c44-406b-a52f-a0851d7b02c4",
+          "registered 07dd31bb844b MX16 / MX15 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "hole_to_hole|287255000|44050000|025b1928-f6a9-4da9-9e34-f6cf1d2506c7|e0ef0362-5245-468e-9fd7-d1fa4538011a",
+          "registered 54bc56726dab MX32 / MX33 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "hole_to_hole|289001250|82150000|0d224486-8ce2-4aa6-af0b-103f2f90c559|dce2c28b-32eb-40e5-b57c-886cedaa6071",
+          "registered b7d89401ab07 MX73 / MX72 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "hole_to_hole|289318750|53575000|0115662c-e2f8-434d-9891-c9ed6e411154|a703e45d-d55b-40ef-be52-ffb2886962ee",
+          "registered 94f05865e314 S52 / MX34 · MX 관통 패드·홀과 다른 홀"
+        ],
+        [
+          "hole_to_hole|289318750|53575000|a703e45d-d55b-40ef-be52-ffb2886962ee|b7bc479d-5b61-49f8-8b78-be712a4fda0b",
+          "registered cc85b0e87934 MX34 / S52 · MX 관통 패드·홀과 다른 홀"
+        ],
+        [
+          "hole_to_hole|290271250|79610000|3ec66921-5219-42de-b389-85dd72571426|dce2c28b-32eb-40e5-b57c-886cedaa6071",
+          "registered b98b9ee0e18f MX73 / MX72 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "hole_to_hole|294081250|82150000|7168f69e-73ea-439d-86a4-629cd1cfe9e0|7bfb78b1-40cf-4602-97f5-91e0e47a15a9",
+          "registered 7a53eaf85a9a MX73 / MX72 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "hole_to_hole|294081250|82150000|7168f69e-73ea-439d-86a4-629cd1cfe9e0|dce2c28b-32eb-40e5-b57c-886cedaa6071",
+          "registered 0cb7f99f28e7 MX73 / MX72 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "hole_to_hole|294240000|19920000|05bd79e4-7e3c-457d-afc5-03903cf320ef|841e5f16-5630-4aac-b1b7-d06e20e02969",
+          "registered 3f4b9a08b239 S15 / MX16 · 선택 MX와 스테빌라이저"
+        ],
+        [
+          "hole_to_hole|294398750|53575000|9496916b-0c4c-479c-a852-c518c3bd2963|b7bc479d-5b61-49f8-8b78-be712a4fda0b",
+          "registered 5b8eb6407cf1 MX34 / S52 · MX 관통 패드·홀과 다른 홀"
+        ],
+        [
+          "hole_to_hole|296303750|65481250|9d8ce589-ffc9-4cec-82aa-8006d4d733c3|e8f2ba7b-ea5d-4c42-97bd-ac6a16dc6023",
+          "registered bc71868dec05 MX52 / S34 · 선택 MX와 스테빌라이저"
+        ],
+        [
+          "hole_to_hole|296780000|25000000|7e3554c4-4bc5-4040-9747-c8e2d106e1c2|bee06c33-c28d-4a2e-af9d-33c260550edc",
+          "registered d7ee82c20f2d MX16 / MX17 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "hole_to_hole|30080000|82150000|3ed87c13-a303-403a-b17b-e6e9866158c3|d179c317-ce2d-41ec-8464-0332c69be97f",
+          "registered f1572ac30792 MX56 / MX54 · 다른 주소의 선택 MX"
+        ],
+        [
+          "hole_to_hole|30080000|82150000|56defa43-6f40-4851-a2be-dc1bc793b25b|d179c317-ce2d-41ec-8464-0332c69be97f",
+          "registered 142a8c12949e MX55 / MX54 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "hole_to_hole|305670000|101200000|7152442b-e4c2-49c1-b05a-56698b55c10a|97a28128-26d7-40cf-aa8a-ab7007fa1aeb",
+          "registered b6cf79aad48a MX90 / MX89 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "hole_to_hole|305670000|25000000|42799960-2695-4d12-a7e4-ea42a593abb9|99debbb7-7322-4ce4-bbbb-8fe4618fbbde",
+          "registered 33af8c91d1c9 MX18 / MX17 · 다른 주소의 선택 MX"
+        ],
+        [
+          "hole_to_hole|305670000|63100000|35ebc7cb-e665-4eec-9265-a568f718f4fb|52937230-4ff7-493f-9e30-ee76e4fdf867",
+          "registered bd3ff0b07165 MX52 / MX53 · 다른 주소의 선택 MX"
+        ],
+        [
+          "hole_to_hole|305987500|44050000|08713a4e-f3d2-4996-8a16-68d0a6bcb41c|a3fba464-6f8d-44ab-a29a-119823b1ecb4",
+          "registered 543812199290 MX36 / MX35 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "hole_to_hole|305987500|44050000|64d742eb-0e05-4ae6-87b2-044902f58719|a3fba464-6f8d-44ab-a29a-119823b1ecb4",
+          "registered 3c176290adfb MX36 / MX35 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "hole_to_hole|306940000|98660000|7938fbac-4219-44b3-bd70-10cd080f4ae8|97a28128-26d7-40cf-aa8a-ab7007fa1aeb",
+          "registered 7fb17f05cf4e MX90 / MX89 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "hole_to_hole|309480000|68180000|04f51eb6-707d-4c18-86c8-cafb82224d3a|d9ca826d-8e97-4180-8fa1-0a3049fd3f9f",
+          "LED5 / S52 · 2.25U 엔터 180도 조합 한정 소유자 승인(드릴 후 두 넷 연결 확인)"
+        ],
+        [
+          "hole_to_hole|310750000|101200000|7a98eccb-f41b-4026-8c2a-64a75c6cf423|c9d4b88d-e8e7-4604-b829-035e8734c863",
+          "registered c972724d100b MX89 / MX90 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "hole_to_hole|311067500|44050000|511defff-d1f2-4f04-bf8b-43103804b1f1|c9f2dfdc-51b2-405f-bc7f-af7ac51672c1",
+          "registered 22df089b6cad MX36 / MX35 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "hole_to_hole|312020000|68180000|d1e97dc3-87e1-4a11-a719-9c0dca1361c2|d9ca826d-8e97-4180-8fa1-0a3049fd3f9f",
+          "LED5 / S52 · 2.25U 엔터 180도 조합 한정 소유자 승인(드릴 후 두 넷 연결 확인)"
+        ],
+        [
+          "hole_to_hole|313131250|18015000|029a7bc2-6972-4eac-8ffc-aae58f53a52c|aaf1670b-b7d1-4dcd-9666-a5e331a72659",
+          "registered 92b22dd27b3c S15 / MX18 · 선택 MX와 스테빌라이저"
+        ],
+        [
+          "hole_to_hole|32461250|63100000|779a3c73-f65b-4e8d-8949-e605b6ffda97|c2545524-2e6f-434b-a917-b3b9c64208d5",
+          "registered a11b07f7ca90 MX38 / MX37 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "hole_to_hole|32461250|82150000|1a270abe-2f8e-45e3-876c-1e05fab0ef21|3ed87c13-a303-403a-b17b-e6e9866158c3",
+          "registered 19ec1905f155 MX55 / MX56 · 다른 주소의 선택 MX"
+        ],
+        [
+          "hole_to_hole|41986250|82150000|313e3011-c969-4902-9e99-3efa79ad131e|6caba6e3-783b-4b18-901a-4ead670b594e",
+          "registered eb90ea681ecd MX56 / MX58 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "hole_to_hole|41986250|82150000|313e3011-c969-4902-9e99-3efa79ad131e|ef27534b-d0d8-420b-b8f1-61f4f56d4751",
+          "registered 42197686c306 MX56 / MX57 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "hole_to_hole|46431250|82150000|18d906e5-9b38-4b42-a5f0-97891695ad35|617239e8-b6c0-4b02-a56f-f7e9e7fd491a",
+          "registered 3f6cdea1b13b MX57 / MX58 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "hole_to_hole|46431250|82150000|18d906e5-9b38-4b42-a5f0-97891695ad35|6caba6e3-783b-4b18-901a-4ead670b594e",
+          "registered 257f43fcf82d MX57 / MX58 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "hole_to_hole|46431250|82150000|18d906e5-9b38-4b42-a5f0-97891695ad35|cfbc1ada-fb76-4979-9846-d74b343aab85",
+          "registered 81c6a0b02aa8 MX57 / MX58 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "hole_to_hole|48812500|75165000|d1fc1c5c-6178-4311-8be9-97f6b9a39b9d|e44d7bb7-4ef5-48bf-a8cd-e5cc441705f5",
+          "registered 7ad9e22c9b5f MX57 / S56 · 선택 MX와 스테빌라이저"
+        ],
+        [
+          "hole_to_hole|51511250|82150000|3612c0aa-fe63-44a4-8cfe-2d12739ffa5a|cfbc1ada-fb76-4979-9846-d74b343aab85",
+          "registered c2f1b25cb2b7 MX57 / MX58 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "npth_inside_courtyard|153270000|101200000|27626713-ceff-4e7e-aab5-0435ff9792d3|30ce1ea6-bbc9-4830-9ee2-a99551e9dcea",
+          "registered 951c77e06ee0 MX80 / MX79 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "npth_inside_courtyard|153905000|101200000|cd8e96d8-afcc-4f7b-93e1-43cc9c43c66a|7f66a6f7-497a-48e2-9a4a-8bd7b739ea32",
+          "registered 3ef35d540408 MX79 / MX80 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "npth_inside_courtyard|158350000|108185000|5a03c395-8665-4147-8506-0bbb7bd66d23|7f66a6f7-497a-48e2-9a4a-8bd7b739ea32",
+          "registered 83089c89cd50 S80 / MX80 · 선택 MX와 스테빌라이저"
+        ],
+        [
+          "npth_inside_courtyard|158350000|92945000|0e4e4c15-82f2-455d-83df-66b765608dfb|7f66a6f7-497a-48e2-9a4a-8bd7b739ea32",
+          "registered e6f0386326a4 S80 / MX80 · 선택 MX와 스테빌라이저"
+        ],
+        [
+          "npth_inside_courtyard|177400000|108185000|2843a36d-dcce-4dff-93be-ca26f4effa21|9e7c0df8-a23d-4909-9fa9-86a697620c2a",
+          "registered 7caa66cfee71 S80 / MX81 · 선택 MX와 스테빌라이저"
+        ],
+        [
+          "npth_inside_courtyard|177400000|92945000|c5d3e372-9a74-4e57-99a5-57355e138c25|9e7c0df8-a23d-4909-9fa9-86a697620c2a",
+          "registered de705026b4a6 S80 / MX81 · 선택 MX와 스테빌라이저"
+        ],
+        [
+          "npth_inside_courtyard|196450000|108185000|64b94ac5-c494-48e5-95b4-8c022b414aa8|0590fc3b-b49e-4182-ba35-52134c246eee",
+          "registered 1eac760c6e87 S80 / MX82 · 선택 MX와 스테빌라이저"
+        ],
+        [
+          "npth_inside_courtyard|196450000|92945000|6c5e4fe1-69e3-4293-a549-ce5eca20b87c|0590fc3b-b49e-4182-ba35-52134c246eee",
+          "registered 40e56389d573 S80 / MX82 · 선택 MX와 스테빌라이저"
+        ],
+        [
+          "npth_inside_courtyard|19920000|82150000|17ffedbe-c48f-4a90-b807-c8c7da46d8f9|6e8717e7-7e84-4e05-b098-e52cd47b3c60",
+          "registered 86cacd724e48 MX54 / MX55 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "npth_inside_courtyard|215500000|108185000|6783ced5-8d03-428f-8799-7944db2c18e2|070513f0-4999-4dd5-b3d3-806ee9253aff",
+          "registered 461878c3b4fa S80 / MX83 · 선택 MX와 스테빌라이저"
+        ],
+        [
+          "npth_inside_courtyard|215500000|92945000|0ee70125-08c6-47c3-a3e7-b4cb657c63d8|070513f0-4999-4dd5-b3d3-806ee9253aff",
+          "registered b0201f9ce128 S80 / MX83 · 선택 MX와 스테빌라이저"
+        ],
+        [
+          "npth_inside_courtyard|22301250|82150000|373a1e6b-111e-4df3-8e5a-c6846c97cf2e|634a1a41-74cf-4b50-ba18-6bfbff9fb521",
+          "registered 902da02b8a39 MX55 / MX54 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "npth_inside_courtyard|238995000|101200000|c658474e-72a0-4fbc-a728-72493cbef7db|2b780748-0b75-4149-9cb8-7370bf68ddf9",
+          "registered df889e90bde4 MX85 / MX84 · 다른 주소의 선택 MX"
+        ],
+        [
+          "npth_inside_courtyard|239312500|101200000|2c0fd297-3a81-4c38-a30f-275b36e58df9|1f807c79-7c3b-4d60-ad74-9124ba98fcfb",
+          "registered 5515b4484c4a MX84 / MX85 · 다른 주소의 선택 MX"
+        ],
+        [
+          "npth_inside_courtyard|244075000|101200000|358a8830-4a65-444e-b5fa-cb6af3058db0|2b780748-0b75-4149-9cb8-7370bf68ddf9",
+          "registered 3be966d194d0 MX85 / MX84 · 다른 주소의 선택 MX"
+        ],
+        [
+          "npth_inside_courtyard|244392500|101200000|1c7388b3-b9f1-455b-b6cc-b6fc54c0f7af|1f807c79-7c3b-4d60-ad74-9124ba98fcfb",
+          "registered 53d881a3cede MX84 / MX85 · 다른 주소의 선택 MX"
+        ],
+        [
+          "npth_inside_courtyard|25000000|75165000|907fe75b-6f0d-4f40-ac3d-65ce6e316c40|634a1a41-74cf-4b50-ba18-6bfbff9fb521",
+          "registered 0bd90f52bebc S56 / MX54 · 선택 MX와 스테빌라이저"
+        ],
+        [
+          "npth_inside_courtyard|25000000|75165000|907fe75b-6f0d-4f40-ac3d-65ce6e316c40|6e8717e7-7e84-4e05-b098-e52cd47b3c60",
+          "registered dcb75cfda519 S56 / MX55 · 선택 MX와 스테빌라이저"
+        ],
+        [
+          "npth_inside_courtyard|25000000|82150000|f8895263-d9db-4fea-88f2-eb675e59be51|6e8717e7-7e84-4e05-b098-e52cd47b3c60",
+          "registered 4b84553d7f03 MX54 / MX55 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "npth_inside_courtyard|25000000|90405000|e8521e58-1d57-4fc1-889a-9644cbbd7f81|634a1a41-74cf-4b50-ba18-6bfbff9fb521",
+          "registered a4f97ffa6bd9 S56 / MX54 · 선택 MX와 스테빌라이저"
+        ],
+        [
+          "npth_inside_courtyard|25000000|90405000|e8521e58-1d57-4fc1-889a-9644cbbd7f81|6e8717e7-7e84-4e05-b098-e52cd47b3c60",
+          "registered 4f21e703e5fd S56 / MX55 · 선택 MX와 스테빌라이저"
+        ],
+        [
+          "npth_inside_courtyard|258362500|82150000|72ec2976-cf8f-4421-9efa-39c8ab9bd61b|77eb510c-f0ff-4992-a683-90718e382522",
+          "registered 37f6295282e1 MX69 / MX70 · 다른 주소의 선택 MX"
+        ],
+        [
+          "npth_inside_courtyard|260426250|82150000|cdceb2a9-e5d7-47d2-aac0-615c42a3a8bd|c4f7ccd1-22df-469a-8eea-15dae5ad4b74",
+          "registered c9db57d253c2 MX70 / MX69 · 다른 주소의 선택 MX"
+        ],
+        [
+          "npth_inside_courtyard|263125000|75165000|8f59eed4-c616-45fa-bd7e-32322ea5e47d|77eb510c-f0ff-4992-a683-90718e382522",
+          "registered a935cc0cc052 S71 / MX70 · 선택 MX와 스테빌라이저"
+        ],
+        [
+          "npth_inside_courtyard|263125000|75165000|8f59eed4-c616-45fa-bd7e-32322ea5e47d|c4f7ccd1-22df-469a-8eea-15dae5ad4b74",
+          "registered 5345176dd00e S71 / MX69 · 선택 MX와 스테빌라이저"
+        ],
+        [
+          "npth_inside_courtyard|263125000|90405000|aaa40cf7-9376-4dcc-89c1-084bc5e22810|77eb510c-f0ff-4992-a683-90718e382522",
+          "registered 45e6d0499441 S71 / MX70 · 선택 MX와 스테빌라이저"
+        ],
+        [
+          "npth_inside_courtyard|263125000|90405000|aaa40cf7-9376-4dcc-89c1-084bc5e22810|c4f7ccd1-22df-469a-8eea-15dae5ad4b74",
+          "registered 6403ca9d2e15 S71 / MX69 · 선택 MX와 스테빌라이저"
+        ],
+        [
+          "npth_inside_courtyard|263442500|82150000|e537e1f0-dd94-4afb-ac4c-290114611c14|77eb510c-f0ff-4992-a683-90718e382522",
+          "registered 4576d513769d MX69 / MX70 · 다른 주소의 선택 MX"
+        ],
+        [
+          "npth_inside_courtyard|265506250|82150000|0dbcec70-ef8e-4146-bf83-0f2cc6b5d171|c4f7ccd1-22df-469a-8eea-15dae5ad4b74",
+          "registered 47e66d4922a6 MX70 / MX69 · 다른 주소의 선택 MX"
+        ],
+        [
+          "npth_inside_courtyard|267887500|54845000|c20a5060-d30d-4892-8c06-886fa6be87db|5e27ac2b-5573-4562-9587-301fd5a19f18",
+          "registered 018c40a5a1b5 S52 / MX50 · 선택 MX와 스테빌라이저"
+        ],
+        [
+          "npth_inside_courtyard|267887500|70085000|03d07d60-5bec-4a45-b2cc-8cc2df3dc061|5e27ac2b-5573-4562-9587-301fd5a19f18",
+          "registered 88003ae5de61 S52 / MX50 · 선택 MX와 스테빌라이저"
+        ],
+        [
+          "npth_inside_courtyard|269951250|82150000|976369c4-227f-4e8e-9fe9-8895eb488d90|77eb510c-f0ff-4992-a683-90718e382522",
+          "registered 7f07acabc241 MX71 / MX70 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "npth_inside_courtyard|270268750|18015000|2cef9a58-f7ef-44a1-96d0-d4e3df276cc9|9c36b68c-0988-4a3d-a65e-c741fe343bb9",
+          "registered 284661fa786e S15 / MX14 · 선택 MX와 스테빌라이저"
+        ],
+        [
+          "npth_inside_courtyard|270268750|33255000|e9b18162-85a6-4db1-a209-dc4f5218065e|9c36b68c-0988-4a3d-a65e-c741fe343bb9",
+          "registered 58c738ec3544 S15 / MX14 · 선택 MX와 스테빌라이저"
+        ],
+        [
+          "npth_inside_courtyard|270586250|82150000|833395e8-e40b-4b22-937d-cfa7cddd6e20|5ab0cd74-9ee7-4c56-9451-cebd570f7406",
+          "registered 243fd96050ce MX70 / MX71 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "npth_inside_courtyard|27063750|63100000|1a0db6e2-a4f5-42a6-bd8a-96256076bc1d|17695367-2539-4fd5-bd71-f486611fe19b",
+          "registered 3760bda285fa MX38 / MX37 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "npth_inside_courtyard|272332500|101200000|6065d099-8598-4056-ab68-263be8d59dc8|047f21b2-04e8-4725-b884-06e1170aac9f",
+          "registered 9a900da6824a MX87 / MX86 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "npth_inside_courtyard|272650000|101200000|c7f1dfc5-d1dc-4909-90fb-d2769c1290d4|7fe5ff6e-bf5f-4727-aae7-e25b4d81b39c",
+          "registered 8031b64c345f MX86 / MX87 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "npth_inside_courtyard|272967500|63100000|a7572176-4df4-4c47-a2dd-6a297e041248|dc6fece0-2699-4eb7-9626-22e84273af46",
+          "registered d1777a5ad0e5 MX50 / MX51 · 다른 주소의 선택 MX"
+        ],
+        [
+          "npth_inside_courtyard|27381250|63100000|4d66fcaa-028f-43b2-9518-0d4142dafa32|9511e37c-c93a-48a6-bd88-dce9a528421d",
+          "registered 542bad7efe23 MX37 / MX38 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "npth_inside_courtyard|27381250|82150000|56defa43-6f40-4851-a2be-dc1bc793b25b|634a1a41-74cf-4b50-ba18-6bfbff9fb521",
+          "registered 9f93bf01d5cc MX55 / MX54 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "npth_inside_courtyard|274713750|63100000|ed417969-adf3-4e39-8951-422b18f9980a|5e27ac2b-5573-4562-9587-301fd5a19f18",
+          "registered 8666f16f29a0 MX51 / MX50 · 다른 주소의 선택 MX"
+        ],
+        [
+          "npth_inside_courtyard|277095000|25000000|bc0852c6-42ad-482f-a291-3995b9eb6643|9c36b68c-0988-4a3d-a65e-c741fe343bb9",
+          "registered d496597bb2d6 MX15 / MX14 · 다른 주소의 선택 MX"
+        ],
+        [
+          "npth_inside_courtyard|277412500|101200000|5f54c8da-3840-4d93-a75e-a31a69284260|047f21b2-04e8-4725-b884-06e1170aac9f",
+          "registered 86c7900a514d MX87 / MX86 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "npth_inside_courtyard|277730000|101200000|ca89250f-028b-42c2-94d2-f9b9007e859f|7fe5ff6e-bf5f-4727-aae7-e25b4d81b39c",
+          "registered 6578a32be3f9 MX86 / MX87 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "npth_inside_courtyard|277730000|25000000|e49f4517-a353-4a48-b20b-96e4c45b36f5|3ee78bc8-6713-4889-a983-c144d084569b",
+          "registered 302c110dff95 MX14 / MX15 · 다른 주소의 선택 MX"
+        ],
+        [
+          "npth_inside_courtyard|281063750|41668750|cc785c2f-338e-4869-a34b-b0042b8670fd|61b20340-5144-41da-a334-4c02919c7734",
+          "registered 32c9afb26bf7 S34 / MX32 · 선택 MX와 스테빌라이저"
+        ],
+        [
+          "npth_inside_courtyard|281063750|41668750|cc785c2f-338e-4869-a34b-b0042b8670fd|daf6303e-2b9f-43e4-8175-23736092e192",
+          "registered 71ed38486d57 S34 / MX33 · 선택 MX와 스테빌라이저"
+        ],
+        [
+          "npth_inside_courtyard|281063750|65481250|285f6ea5-e706-445e-ba2f-0228b1449b6e|dc6fece0-2699-4eb7-9626-22e84273af46",
+          "registered 10415101ebc3 S34 / MX51 · 선택 MX와 스테빌라이저"
+        ],
+        [
+          "npth_inside_courtyard|281857500|44050000|864125c9-6152-4505-88b3-21b746d490d3|61b20340-5144-41da-a334-4c02919c7734",
+          "registered 49ee6ec49f5b MX33 / MX32 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "npth_inside_courtyard|282175000|44050000|ce49c89b-f1a6-4fb1-b984-a937b6c627a8|daf6303e-2b9f-43e4-8175-23736092e192",
+          "registered 771e0f893307 MX32 / MX33 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "npth_inside_courtyard|282175000|75165000|980a64e1-7196-4c4a-bf11-27aae1a7780a|5ab0cd74-9ee7-4c56-9451-cebd570f7406",
+          "registered f697316fced2 S71 / MX71 · 선택 MX와 스테빌라이저"
+        ],
+        [
+          "npth_inside_courtyard|282175000|90405000|5d91fa4b-f64a-4af1-a49d-3ca5bda4aaee|5ab0cd74-9ee7-4c56-9451-cebd570f7406",
+          "registered ddc8e0acd181 S71 / MX71 · 선택 MX와 스테빌라이저"
+        ],
+        [
+          "npth_inside_courtyard|286620000|25000000|3577ff7b-681d-4e9c-9b78-99233ca6b295|3ee78bc8-6713-4889-a983-c144d084569b",
+          "registered dd4b8242265f MX16 / MX15 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "npth_inside_courtyard|286620000|82150000|a866ada6-5725-4c04-8294-9eadbec535d6|1c075f3c-cd92-4fb8-8e36-92cfb1360dce",
+          "registered 7771998dde63 MX72 / MX73 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "npth_inside_courtyard|286937500|44050000|e0ef0362-5245-468e-9fd7-d1fa4538011a|61b20340-5144-41da-a334-4c02919c7734",
+          "registered d47dfc3f8702 MX33 / MX32 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "npth_inside_courtyard|286937500|54845000|0115662c-e2f8-434d-9891-c9ed6e411154|409e281d-141a-4626-91e7-5cddc015896b",
+          "registered 1a47387e400e S52 / MX34 · 선택 MX와 스테빌라이저"
+        ],
+        [
+          "npth_inside_courtyard|286937500|54845000|0115662c-e2f8-434d-9891-c9ed6e411154|dc6fece0-2699-4eb7-9626-22e84273af46",
+          "registered a93138292f3a S52 / MX51 · 선택 MX와 스테빌라이저"
+        ],
+        [
+          "npth_inside_courtyard|286937500|70085000|ce2ce98b-0863-4c83-a169-b0f5905af3f1|dc6fece0-2699-4eb7-9626-22e84273af46",
+          "registered 636e15acdbec S52 / MX51 · 선택 MX와 스테빌라이저"
+        ],
+        [
+          "npth_inside_courtyard|286937500|75165000|47fd0158-eacb-46f6-bc48-a703cf409f18|1c075f3c-cd92-4fb8-8e36-92cfb1360dce",
+          "registered 4d289f4fe284 S71 / MX73 · 선택 MX와 스테빌라이저"
+        ],
+        [
+          "npth_inside_courtyard|286937500|75165000|47fd0158-eacb-46f6-bc48-a703cf409f18|8b0f0ade-90aa-4b0a-902f-d5134c97a9dc",
+          "registered 79a50bbed0c4 S71 / MX72 · 선택 MX와 스테빌라이저"
+        ],
+        [
+          "npth_inside_courtyard|286937500|90405000|a89e4fdf-6f48-4c90-b6a8-0ea952239708|1c075f3c-cd92-4fb8-8e36-92cfb1360dce",
+          "registered 1a6844164b1b S71 / MX73 · 선택 MX와 스테빌라이저"
+        ],
+        [
+          "npth_inside_courtyard|286937500|90405000|a89e4fdf-6f48-4c90-b6a8-0ea952239708|8b0f0ade-90aa-4b0a-902f-d5134c97a9dc",
+          "registered 48bc8aab7e22 S71 / MX72 · 선택 MX와 스테빌라이저"
+        ],
+        [
+          "npth_inside_courtyard|287255000|25000000|d5635f80-9c44-406b-a52f-a0851d7b02c4|1f8f99b6-f1a5-4e0e-bd6d-8afd8f2147b6",
+          "registered 6cfa3584c9a2 MX15 / MX16 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "npth_inside_courtyard|287255000|44050000|025b1928-f6a9-4da9-9e34-f6cf1d2506c7|daf6303e-2b9f-43e4-8175-23736092e192",
+          "registered 0d736371adf5 MX32 / MX33 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "npth_inside_courtyard|289001250|82150000|0d224486-8ce2-4aa6-af0b-103f2f90c559|8b0f0ade-90aa-4b0a-902f-d5134c97a9dc",
+          "registered fc469a0ce2dc MX73 / MX72 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "npth_inside_courtyard|289318750|18015000|05489b06-f395-4bec-b0e3-a00fffd8b8e5|1f8f99b6-f1a5-4e0e-bd6d-8afd8f2147b6",
+          "registered 2a307f398d50 S15 / MX16 · 선택 MX와 스테빌라이저"
+        ],
+        [
+          "npth_inside_courtyard|289318750|18015000|05489b06-f395-4bec-b0e3-a00fffd8b8e5|3ee78bc8-6713-4889-a983-c144d084569b",
+          "registered 946759c302e9 S15 / MX15 · 선택 MX와 스테빌라이저"
+        ],
+        [
+          "npth_inside_courtyard|289318750|33255000|1b88ff9a-b86b-4c92-8cda-5fa69a900205|1f8f99b6-f1a5-4e0e-bd6d-8afd8f2147b6",
+          "registered 0959ceb2ad7b S15 / MX16 · 선택 MX와 스테빌라이저"
+        ],
+        [
+          "npth_inside_courtyard|289318750|33255000|1b88ff9a-b86b-4c92-8cda-5fa69a900205|3ee78bc8-6713-4889-a983-c144d084569b",
+          "registered 49f8b065363a S15 / MX15 · 선택 MX와 스테빌라이저"
+        ],
+        [
+          "npth_inside_courtyard|291700000|54845000|b7bc479d-5b61-49f8-8b78-be712a4fda0b|409e281d-141a-4626-91e7-5cddc015896b",
+          "registered d5bf6f623149 S52 / MX34 · 선택 MX와 스테빌라이저"
+        ],
+        [
+          "npth_inside_courtyard|291700000|54845000|b7bc479d-5b61-49f8-8b78-be712a4fda0b|f07df197-f226-499a-8384-1e909eb64a44",
+          "registered 015ef259cb85 S52 / MX52 · 선택 MX와 스테빌라이저"
+        ],
+        [
+          "npth_inside_courtyard|291700000|70085000|04f54d47-0377-434d-b2ac-380381e3bdd3|f07df197-f226-499a-8384-1e909eb64a44",
+          "registered 30374691d287 S52 / MX52 · 선택 MX와 스테빌라이저"
+        ],
+        [
+          "npth_inside_courtyard|291700000|82150000|dce2c28b-32eb-40e5-b57c-886cedaa6071|1c075f3c-cd92-4fb8-8e36-92cfb1360dce",
+          "registered 79b12fbcda1b MX72 / MX73 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "npth_inside_courtyard|294081250|18015000|05bd79e4-7e3c-457d-afc5-03903cf320ef|1f8f99b6-f1a5-4e0e-bd6d-8afd8f2147b6",
+          "registered a33426ee5543 S15 / MX16 · 선택 MX와 스테빌라이저"
+        ],
+        [
+          "npth_inside_courtyard|294081250|18015000|05bd79e4-7e3c-457d-afc5-03903cf320ef|95995664-bb01-4a01-b99c-95b14261d6d5",
+          "registered 95eed02a1bf2 S15 / MX17 · 선택 MX와 스테빌라이저"
+        ],
+        [
+          "npth_inside_courtyard|294081250|33255000|f1a101b8-a60d-4b71-a5e5-3f50d34610b1|1f8f99b6-f1a5-4e0e-bd6d-8afd8f2147b6",
+          "registered bbdde1064031 S15 / MX16 · 선택 MX와 스테빌라이저"
+        ],
+        [
+          "npth_inside_courtyard|294081250|33255000|f1a101b8-a60d-4b71-a5e5-3f50d34610b1|95995664-bb01-4a01-b99c-95b14261d6d5",
+          "registered 371eb20b5846 S15 / MX17 · 선택 MX와 스테빌라이저"
+        ],
+        [
+          "npth_inside_courtyard|294081250|82150000|7168f69e-73ea-439d-86a4-629cd1cfe9e0|8b0f0ade-90aa-4b0a-902f-d5134c97a9dc",
+          "registered 4ceaf0a359be MX73 / MX72 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "npth_inside_courtyard|296145000|25000000|bee06c33-c28d-4a2e-af9d-33c260550edc|1f8f99b6-f1a5-4e0e-bd6d-8afd8f2147b6",
+          "registered 3312ef904e06 MX17 / MX16 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "npth_inside_courtyard|296303750|65481250|e8f2ba7b-ea5d-4c42-97bd-ac6a16dc6023|f07df197-f226-499a-8384-1e909eb64a44",
+          "registered 0bf07dcff687 S34 / MX52 · 선택 MX와 스테빌라이저"
+        ],
+        [
+          "npth_inside_courtyard|296780000|25000000|7e3554c4-4bc5-4040-9747-c8e2d106e1c2|95995664-bb01-4a01-b99c-95b14261d6d5",
+          "registered e9f61755d8a9 MX16 / MX17 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "npth_inside_courtyard|296780000|82150000|7bfb78b1-40cf-4602-97f5-91e0e47a15a9|1c075f3c-cd92-4fb8-8e36-92cfb1360dce",
+          "registered 4f904db7d617 MX72 / MX73 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "npth_inside_courtyard|298843750|63100000|9d8ce589-ffc9-4cec-82aa-8006d4d733c3|2e67b497-a02d-4d24-8422-e9e7301ecb25",
+          "registered 658ea60c84b6 MX52 / S34 · 선택 MX와 스테빌라이저"
+        ],
+        [
+          "npth_inside_courtyard|299161250|82150000|b2417539-c9a6-45a8-81dc-d5f3b9097c31|8b0f0ade-90aa-4b0a-902f-d5134c97a9dc",
+          "registered 50c57aa7fc4a MX73 / MX72 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "npth_inside_courtyard|30080000|82150000|d179c317-ce2d-41ec-8464-0332c69be97f|6e8717e7-7e84-4e05-b098-e52cd47b3c60",
+          "registered 874ddee9edbf MX54 / MX55 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "npth_inside_courtyard|30080000|82150000|d179c317-ce2d-41ec-8464-0332c69be97f|7270b453-d058-4097-8d2d-898eb12a100c",
+          "registered aa23f1729910 MX54 / MX56 · 다른 주소의 선택 MX"
+        ],
+        [
+          "npth_inside_courtyard|303923750|63100000|35ebc7cb-e665-4eec-9265-a568f718f4fb|33861d4c-f0f0-48f9-8e6e-8d2fadcb7cee",
+          "registered ae759931ce86 MX52 / MX53 · 다른 주소의 선택 MX"
+        ],
+        [
+          "npth_inside_courtyard|305670000|101200000|7152442b-e4c2-49c1-b05a-56698b55c10a|f8b903ba-f60d-4c4f-bcfd-b305756f3fa3",
+          "registered f46dedbd75dc MX90 / MX89 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "npth_inside_courtyard|305670000|25000000|42799960-2695-4d12-a7e4-ea42a593abb9|95995664-bb01-4a01-b99c-95b14261d6d5",
+          "registered a9fa8203ce55 MX18 / MX17 · 다른 주소의 선택 MX"
+        ],
+        [
+          "npth_inside_courtyard|305670000|44050000|08713a4e-f3d2-4996-8a16-68d0a6bcb41c|37c8bafc-8b79-4ee8-87a8-943a2c9b4a74",
+          "registered aef1bdc287f5 MX36 / MX35 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "npth_inside_courtyard|305670000|63100000|52937230-4ff7-493f-9e30-ee76e4fdf867|f07df197-f226-499a-8384-1e909eb64a44",
+          "registered cc5aaafe2d37 MX53 / MX52 · 다른 주소의 선택 MX"
+        ],
+        [
+          "npth_inside_courtyard|305987500|101200000|97a28128-26d7-40cf-aa8a-ab7007fa1aeb|d38488de-867f-4c42-88f5-c61f7e287f6b",
+          "registered 48ba5b31c345 MX89 / MX90 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "npth_inside_courtyard|305987500|44050000|a3fba464-6f8d-44ab-a29a-119823b1ecb4|97c50692-41a0-4b30-9258-0b3c06212b38",
+          "registered 97f86edcabc6 MX35 / MX36 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "npth_inside_courtyard|305987500|75165000|f51f05c2-dab5-4627-8fc2-f511e4fcab56|f25bd627-28ad-47b5-abec-de98475b2577",
+          "registered 37edcc7ff6c9 S71 / MX74 · 선택 MX와 스테빌라이저"
+        ],
+        [
+          "npth_inside_courtyard|305987500|90405000|a88c557e-5c5b-4bd1-a9b8-7395c9cbc517|f25bd627-28ad-47b5-abec-de98475b2577",
+          "registered 3db2ec643a59 S71 / MX74 · 선택 MX와 스테빌라이저"
+        ],
+        [
+          "npth_inside_courtyard|306305000|25000000|99debbb7-7322-4ce4-bbbb-8fe4618fbbde|649b0f84-f1f2-4a76-a515-f417186af534",
+          "registered ba05408390b8 MX17 / MX18 · 다른 주소의 선택 MX"
+        ],
+        [
+          "npth_inside_courtyard|310750000|101200000|c9d4b88d-e8e7-4604-b829-035e8734c863|f8b903ba-f60d-4c4f-bcfd-b305756f3fa3",
+          "registered b697cb735520 MX90 / MX89 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "npth_inside_courtyard|310750000|44050000|511defff-d1f2-4f04-bf8b-43103804b1f1|37c8bafc-8b79-4ee8-87a8-943a2c9b4a74",
+          "registered 4e3b04ea459a MX36 / MX35 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "npth_inside_courtyard|310750000|54845000|721dc99e-f98c-42f6-85e7-440790de579c|33861d4c-f0f0-48f9-8e6e-8d2fadcb7cee",
+          "registered 50744a890019 S52 / MX53 · 선택 MX와 스테빌라이저"
+        ],
+        [
+          "npth_inside_courtyard|310750000|70085000|d9ca826d-8e97-4180-8fa1-0a3049fd3f9f|33861d4c-f0f0-48f9-8e6e-8d2fadcb7cee",
+          "registered 898183a6c6fa S52 / MX53 · 선택 MX와 스테빌라이저"
+        ],
+        [
+          "npth_inside_courtyard|311067500|101200000|7a98eccb-f41b-4026-8c2a-64a75c6cf423|d38488de-867f-4c42-88f5-c61f7e287f6b",
+          "registered c0c8b912a79c MX89 / MX90 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "npth_inside_courtyard|311067500|44050000|c9f2dfdc-51b2-405f-bc7f-af7ac51672c1|97c50692-41a0-4b30-9258-0b3c06212b38",
+          "registered 34a3e43bd03a MX35 / MX36 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "npth_inside_courtyard|313131250|18015000|029a7bc2-6972-4eac-8ffc-aae58f53a52c|649b0f84-f1f2-4a76-a515-f417186af534",
+          "registered a2c07067bf4a S15 / MX18 · 선택 MX와 스테빌라이저"
+        ],
+        [
+          "npth_inside_courtyard|313131250|33255000|ad070ebd-48c3-4e18-a9cd-955642ad86b6|649b0f84-f1f2-4a76-a515-f417186af534",
+          "registered a1baddef18de S15 / MX18 · 선택 MX와 스테빌라이저"
+        ],
+        [
+          "npth_inside_courtyard|31826250|82150000|3ed87c13-a303-403a-b17b-e6e9866158c3|634a1a41-74cf-4b50-ba18-6bfbff9fb521",
+          "registered 7f6061a4ecb6 MX56 / MX54 · 다른 주소의 선택 MX"
+        ],
+        [
+          "npth_inside_courtyard|31826250|82150000|3ed87c13-a303-403a-b17b-e6e9866158c3|6e8717e7-7e84-4e05-b098-e52cd47b3c60",
+          "registered ee40a0bc1c73 MX56 / MX55 · 다른 주소의 선택 MX"
+        ],
+        [
+          "npth_inside_courtyard|32143750|63100000|779a3c73-f65b-4e8d-8949-e605b6ffda97|17695367-2539-4fd5-bd71-f486611fe19b",
+          "registered 19408a513755 MX38 / MX37 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "npth_inside_courtyard|32461250|63100000|c2545524-2e6f-434b-a917-b3b9c64208d5|9511e37c-c93a-48a6-bd88-dce9a528421d",
+          "registered 35afc9f05f5a MX37 / MX38 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "npth_inside_courtyard|32461250|82150000|1a270abe-2f8e-45e3-876c-1e05fab0ef21|634a1a41-74cf-4b50-ba18-6bfbff9fb521",
+          "registered f5f0829cbe54 MX55 / MX54 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "npth_inside_courtyard|32461250|82150000|1a270abe-2f8e-45e3-876c-1e05fab0ef21|7270b453-d058-4097-8d2d-898eb12a100c",
+          "registered 0fc21561dcb1 MX55 / MX56 · 다른 주소의 선택 MX"
+        ],
+        [
+          "npth_inside_courtyard|41351250|82150000|ef27534b-d0d8-420b-b8f1-61f4f56d4751|7270b453-d058-4097-8d2d-898eb12a100c",
+          "registered 9590a22add2d MX57 / MX56 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "npth_inside_courtyard|41351250|82150000|ef27534b-d0d8-420b-b8f1-61f4f56d4751|d4ad5cce-716c-4834-b6d3-5c3e9e536a15",
+          "registered 61c96388f36c MX57 / MX58 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "npth_inside_courtyard|41986250|82150000|313e3011-c969-4902-9e99-3efa79ad131e|8c11e824-763a-41b9-a71e-9452dfdc971e",
+          "registered 71581d878992 MX56 / MX57 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "npth_inside_courtyard|41986250|82150000|313e3011-c969-4902-9e99-3efa79ad131e|d4ad5cce-716c-4834-b6d3-5c3e9e536a15",
+          "registered a710c5b8f7d0 MX56 / MX58 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "npth_inside_courtyard|43732500|82150000|6caba6e3-783b-4b18-901a-4ead670b594e|7270b453-d058-4097-8d2d-898eb12a100c",
+          "registered 7b3f1264bd98 MX58 / MX56 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "npth_inside_courtyard|43732500|82150000|6caba6e3-783b-4b18-901a-4ead670b594e|8c11e824-763a-41b9-a71e-9452dfdc971e",
+          "registered 56aa9e7f0e74 MX58 / MX57 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "npth_inside_courtyard|46431250|82150000|18d906e5-9b38-4b42-a5f0-97891695ad35|d4ad5cce-716c-4834-b6d3-5c3e9e536a15",
+          "registered 3bea336f474d MX57 / MX58 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "npth_inside_courtyard|48812500|75165000|e44d7bb7-4ef5-48bf-a8cd-e5cc441705f5|8c11e824-763a-41b9-a71e-9452dfdc971e",
+          "registered 5fa183b43226 S56 / MX57 · 선택 MX와 스테빌라이저"
+        ],
+        [
+          "npth_inside_courtyard|48812500|75165000|e44d7bb7-4ef5-48bf-a8cd-e5cc441705f5|d4ad5cce-716c-4834-b6d3-5c3e9e536a15",
+          "registered b2defc55a972 S56 / MX58 · 선택 MX와 스테빌라이저"
+        ],
+        [
+          "npth_inside_courtyard|48812500|82150000|cfbc1ada-fb76-4979-9846-d74b343aab85|8c11e824-763a-41b9-a71e-9452dfdc971e",
+          "registered db8354edb007 MX58 / MX57 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "npth_inside_courtyard|48812500|90405000|308feef1-2f60-4e0f-843f-aab3310cf1fb|8c11e824-763a-41b9-a71e-9452dfdc971e",
+          "registered 405bc1e9f4e8 S56 / MX57 · 선택 MX와 스테빌라이저"
+        ],
+        [
+          "npth_inside_courtyard|48812500|90405000|308feef1-2f60-4e0f-843f-aab3310cf1fb|d4ad5cce-716c-4834-b6d3-5c3e9e536a15",
+          "registered fdbf1b315eb1 S56 / MX58 · 선택 MX와 스테빌라이저"
+        ],
+        [
+          "npth_inside_courtyard|51511250|82150000|3612c0aa-fe63-44a4-8cfe-2d12739ffa5a|d4ad5cce-716c-4834-b6d3-5c3e9e536a15",
+          "registered 94ccdb37c018 MX57 / MX58 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "npth_inside_courtyard|53892500|82150000|6d336899-3524-4e20-a255-50169071ffd5|8c11e824-763a-41b9-a71e-9452dfdc971e",
+          "registered 42c0d04dba50 MX58 / MX57 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "pth_inside_courtyard|151365000|96120000|809abcea-ed77-46a1-9777-682c959824e5|7f66a6f7-497a-48e2-9a4a-8bd7b739ea32",
+          "registered dec2f861b631 MX79 / MX80 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "pth_inside_courtyard|154540000|98660000|fef6bbe4-53d3-410c-9d64-b69b313b2aa3|30ce1ea6-bbc9-4830-9ee2-a99551e9dcea",
+          "registered 2c2abb462e75 MX80 / MX79 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "pth_inside_courtyard|21190000|79610000|3a3c740f-8c23-42ac-881d-5ea9056733a6|6e8717e7-7e84-4e05-b098-e52cd47b3c60",
+          "registered bd611bef7aca MX54 / MX55 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "pth_inside_courtyard|23571250|79610000|85f56219-36bd-4234-8f68-eca45c0ae01b|634a1a41-74cf-4b50-ba18-6bfbff9fb521",
+          "registered ddf6c3850d0d MX55 / MX54 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "pth_inside_courtyard|23730000|30080000|ba687eb7-a38b-4b8a-8ce9-7f288121ad0d|f12794d5-4fe7-4b22-a588-cb2ffbec70e7",
+          "registered 73c8c856e840 LED1 / MX1 · MX 내부 DIP LED"
+        ],
+        [
+          "pth_inside_courtyard|240265000|98660000|a0a9ec2d-5c9b-446b-b98b-84690140172b|2b780748-0b75-4149-9cb8-7370bf68ddf9",
+          "registered 730338d5f729 MX85 / MX84 · 다른 주소의 선택 MX"
+        ],
+        [
+          "pth_inside_courtyard|241852500|96120000|5bfe5891-9cb7-451b-8007-a1603a7ccaa4|1f807c79-7c3b-4d60-ad74-9124ba98fcfb",
+          "registered 78c869fd3795 MX84 / MX85 · 다른 주소의 선택 MX"
+        ],
+        [
+          "pth_inside_courtyard|246615000|96120000|9a014866-955c-4d0d-915d-e2169e48c79c|2b780748-0b75-4149-9cb8-7370bf68ddf9",
+          "registered 48fd1986d14a MX85 / MX84 · 다른 주소의 선택 MX"
+        ],
+        [
+          "pth_inside_courtyard|260902500|77070000|26e4e16a-f972-47e0-9ab2-9c437c7ecf6c|77eb510c-f0ff-4992-a683-90718e382522",
+          "registered 73db734bab68 MX69 / MX70 · 다른 주소의 선택 MX"
+        ],
+        [
+          "pth_inside_courtyard|26111250|68180000|e9de518a-3257-4f23-9191-39cc6c4e73e6|17695367-2539-4fd5-bd71-f486611fe19b",
+          "registered bb4f195fd4b5 LED3 / MX37 · MX 내부 DIP LED"
+        ],
+        [
+          "pth_inside_courtyard|26111250|68180000|e9de518a-3257-4f23-9191-39cc6c4e73e6|9511e37c-c93a-48a6-bd88-dce9a528421d",
+          "registered 5d94727a2d17 LED3 / MX38 · MX 내부 DIP LED"
+        ],
+        [
+          "pth_inside_courtyard|261696250|79610000|395446e9-963b-4adc-990c-03b18cd007d8|c4f7ccd1-22df-469a-8eea-15dae5ad4b74",
+          "registered 6fcfbe118f1d MX70 / MX69 · 다른 주소의 선택 MX"
+        ],
+        [
+          "pth_inside_courtyard|26270000|30080000|2e4efc45-a717-41df-b834-3f9245380c37|f12794d5-4fe7-4b22-a588-cb2ffbec70e7",
+          "registered f16429ff9542 LED1 / MX1 · MX 내부 DIP LED"
+        ],
+        [
+          "pth_inside_courtyard|268046250|77070000|ebb0ca56-81eb-4a5d-a66d-b4f6173afc24|5ab0cd74-9ee7-4c56-9451-cebd570f7406",
+          "registered 5db284033705 MX70 / MX71 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "pth_inside_courtyard|271221250|79610000|2c24eb16-6560-45e9-ab4c-ee35022a7ded|77eb510c-f0ff-4992-a683-90718e382522",
+          "registered 32e264c983d4 MX71 / MX70 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "pth_inside_courtyard|273602500|98660000|bcb3e4ba-6f52-4a7c-807a-b19012db2aa6|047f21b2-04e8-4725-b884-06e1170aac9f",
+          "registered 901d32241f2f MX87 / MX86 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "pth_inside_courtyard|275190000|19920000|ca174455-2c27-47d5-b029-e21e79516e37|3ee78bc8-6713-4889-a983-c144d084569b",
+          "registered 25a2ee8664fb MX14 / MX15 · 다른 주소의 선택 MX"
+        ],
+        [
+          "pth_inside_courtyard|275190000|96120000|f420353b-29bf-459f-8276-d6400e50e8d7|7fe5ff6e-bf5f-4727-aae7-e25b4d81b39c",
+          "registered b2ea18c83a3a MX86 / MX87 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "pth_inside_courtyard|27540000|77070000|11f88fc4-b64b-42d0-9037-ef6dc2de2b9b|6e8717e7-7e84-4e05-b098-e52cd47b3c60",
+          "registered 5031e1e25e18 MX54 / MX55 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "pth_inside_courtyard|278365000|22460000|094abce9-791c-43f5-a198-6a255a794df4|9c36b68c-0988-4a3d-a65e-c741fe343bb9",
+          "registered edb9d418eeb6 MX15 / MX14 · 다른 주소의 선택 MX"
+        ],
+        [
+          "pth_inside_courtyard|279952500|96120000|51b0f42f-6220-42bc-a285-bac6dc1c49b6|047f21b2-04e8-4725-b884-06e1170aac9f",
+          "registered 986e48bd7a31 MX87 / MX86 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "pth_inside_courtyard|282333750|58020000|3264a036-c1b1-43ea-9035-2714bd9f6c69|409e281d-141a-4626-91e7-5cddc015896b",
+          "registered 46e98bd8b22d MX51 / MX34 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "pth_inside_courtyard|283127500|41510000|626472d8-6fdd-4811-b007-cb59a67809f6|61b20340-5144-41da-a334-4c02919c7734",
+          "registered b0dde4f5bda0 MX33 / MX32 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "pth_inside_courtyard|28333750|60560000|7ac1d4c9-0b8d-45b9-9de3-1329af51934d|17695367-2539-4fd5-bd71-f486611fe19b",
+          "registered 4348927bd2cb MX38 / MX37 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "pth_inside_courtyard|284715000|19920000|c070fdcb-8394-4567-a558-fea75e6cfeca|1f8f99b6-f1a5-4e0e-bd6d-8afd8f2147b6",
+          "registered fdb803694d02 MX15 / MX16 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "pth_inside_courtyard|284715000|38970000|10075596-6171-41ce-a73a-7226a5edc1d0|daf6303e-2b9f-43e4-8175-23736092e192",
+          "registered d4a03037312b MX32 / MX33 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "pth_inside_courtyard|285508750|51035000|6a847301-f0de-4663-acb9-b49e55c3da2a|61b20340-5144-41da-a334-4c02919c7734",
+          "registered bf9e4d8f9cbb MX34 / MX32 · 다른 주소의 선택 MX"
+        ],
+        [
+          "pth_inside_courtyard|285508750|51035000|6a847301-f0de-4663-acb9-b49e55c3da2a|daf6303e-2b9f-43e4-8175-23736092e192",
+          "registered 7f596c688bbf MX34 / MX33 · 다른 주소의 선택 MX"
+        ],
+        [
+          "pth_inside_courtyard|28651250|68180000|6760fd29-a4b0-4d89-8bf4-eae9642a8f42|17695367-2539-4fd5-bd71-f486611fe19b",
+          "registered a847387f047c LED3 / MX37 · MX 내부 DIP LED"
+        ],
+        [
+          "pth_inside_courtyard|28651250|68180000|6760fd29-a4b0-4d89-8bf4-eae9642a8f42|9511e37c-c93a-48a6-bd88-dce9a528421d",
+          "registered 066bc46a063e LED3 / MX38 · MX 내부 DIP LED"
+        ],
+        [
+          "pth_inside_courtyard|287890000|22460000|a738ed80-4795-45ad-8a0b-9c93a7b26730|3ee78bc8-6713-4889-a983-c144d084569b",
+          "registered c07a29f8acc9 MX16 / MX15 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "pth_inside_courtyard|287890000|79610000|cdd59107-1075-4ae3-80fc-4965dcf9a741|1c075f3c-cd92-4fb8-8e36-92cfb1360dce",
+          "registered 68f5de436239 MX72 / MX73 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "pth_inside_courtyard|289477500|38970000|760a7ebf-2d6f-4bfb-b0bd-063b1f29bc4c|61b20340-5144-41da-a334-4c02919c7734",
+          "registered 8388e4209ce3 MX33 / MX32 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "pth_inside_courtyard|290271250|79610000|3ec66921-5219-42de-b389-85dd72571426|8b0f0ade-90aa-4b0a-902f-d5134c97a9dc",
+          "registered c686bcb8d16f MX73 / MX72 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "pth_inside_courtyard|291858750|48495000|ca9b1a39-c41d-47eb-8eb1-7e9f8316c3d0|daf6303e-2b9f-43e4-8175-23736092e192",
+          "registered 1f74f1540999 MX34 / MX33 · 다른 주소의 선택 MX"
+        ],
+        [
+          "pth_inside_courtyard|294240000|19920000|841e5f16-5630-4aac-b1b7-d06e20e02969|242569b2-a032-472f-a43b-fda28a418ea8",
+          "registered 4fda5629b422 MX16 / S15 · 선택 MX와 스테빌라이저"
+        ],
+        [
+          "pth_inside_courtyard|294240000|19920000|841e5f16-5630-4aac-b1b7-d06e20e02969|95995664-bb01-4a01-b99c-95b14261d6d5",
+          "registered 92c1a5c93ed3 MX16 / MX17 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "pth_inside_courtyard|294240000|77070000|ca8cf4ec-1ca6-4807-a848-4703dc1049b6|1c075f3c-cd92-4fb8-8e36-92cfb1360dce",
+          "registered 7f29b0736a03 MX72 / MX73 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "pth_inside_courtyard|295033750|60560000|12fcb524-7f2b-4743-812b-86bdeac2733d|409e281d-141a-4626-91e7-5cddc015896b",
+          "registered 71eb92b978ca MX52 / MX34 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "pth_inside_courtyard|296621250|77070000|8d0464c8-e664-47cf-a11b-7d75b7077b73|8b0f0ade-90aa-4b0a-902f-d5134c97a9dc",
+          "registered ca9a484c4710 MX73 / MX72 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "pth_inside_courtyard|297415000|22460000|37f62df2-ccce-4d14-9ed6-c4ee7f418177|1f8f99b6-f1a5-4e0e-bd6d-8afd8f2147b6",
+          "registered d1fdc96f6061 MX17 / MX16 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "pth_inside_courtyard|29921250|58020000|c7502711-f93f-420b-8931-b17a59dc84a2|9511e37c-c93a-48a6-bd88-dce9a528421d",
+          "registered 2ff663756635 MX37 / MX38 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "pth_inside_courtyard|29921250|77070000|523d03a4-b4d5-44b1-9dd9-8d99b2d64373|634a1a41-74cf-4b50-ba18-6bfbff9fb521",
+          "registered 03a19174cdd2 MX55 / MX54 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "pth_inside_courtyard|29921250|77070000|523d03a4-b4d5-44b1-9dd9-8d99b2d64373|7270b453-d058-4097-8d2d-898eb12a100c",
+          "registered 70bcb4e0edab MX55 / MX56 · 다른 주소의 선택 MX"
+        ],
+        [
+          "pth_inside_courtyard|303765000|19920000|d095a2d4-0acd-468b-8c9f-b8ca8e6dfb3b|649b0f84-f1f2-4a76-a515-f417186af534",
+          "registered 2c1ca6f98c1f MX17 / MX18 · 다른 주소의 선택 MX"
+        ],
+        [
+          "pth_inside_courtyard|306940000|22460000|342a610d-ab2a-4863-b485-03288cf2ce2f|95995664-bb01-4a01-b99c-95b14261d6d5",
+          "registered 9c7b44a57434 MX18 / MX17 · 다른 주소의 선택 MX"
+        ],
+        [
+          "pth_inside_courtyard|306940000|41510000|64d742eb-0e05-4ae6-87b2-044902f58719|37c8bafc-8b79-4ee8-87a8-943a2c9b4a74",
+          "registered ac374b359d84 MX36 / MX35 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "pth_inside_courtyard|306940000|98660000|7938fbac-4219-44b3-bd70-10cd080f4ae8|f8b903ba-f60d-4c4f-bcfd-b305756f3fa3",
+          "registered 4cd95a1d2a3c MX90 / MX89 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "pth_inside_courtyard|308527500|38970000|4bd08dea-2407-47d2-a155-825e872a7b98|97c50692-41a0-4b30-9258-0b3c06212b38",
+          "registered 57dc1e546def MX35 / MX36 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "pth_inside_courtyard|308527500|96120000|d5bea706-85b5-4dc4-94d1-1b520825abe7|d38488de-867f-4c42-88f5-c61f7e287f6b",
+          "registered f3fdd112bc0a MX89 / MX90 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "pth_inside_courtyard|30873750|68180000|a06fa5a5-da38-4a33-ac03-2d4b83ea9a45|17695367-2539-4fd5-bd71-f486611fe19b",
+          "registered e5b527bfcb7a LED3 / MX37 · MX 내부 DIP LED"
+        ],
+        [
+          "pth_inside_courtyard|30873750|68180000|a06fa5a5-da38-4a33-ac03-2d4b83ea9a45|9511e37c-c93a-48a6-bd88-dce9a528421d",
+          "registered 48553a0c1c63 LED3 / MX38 · MX 내부 DIP LED"
+        ],
+        [
+          "pth_inside_courtyard|309480000|106280000|92c99dab-97a3-4797-abbe-e42ceac1c089|d38488de-867f-4c42-88f5-c61f7e287f6b",
+          "registered bcf21021dd28 LED7 / MX90 · MX 내부 DIP LED"
+        ],
+        [
+          "pth_inside_courtyard|309480000|106280000|92c99dab-97a3-4797-abbe-e42ceac1c089|f8b903ba-f60d-4c4f-bcfd-b305756f3fa3",
+          "registered d7b6ef7d5a8e LED7 / MX89 · MX 내부 DIP LED"
+        ],
+        [
+          "pth_inside_courtyard|309480000|30080000|59b33e2e-9784-4bf3-8912-df52ddecef15|649b0f84-f1f2-4a76-a515-f417186af534",
+          "registered 214855866799 LED2 / MX18 · MX 내부 DIP LED"
+        ],
+        [
+          "pth_inside_courtyard|309480000|49130000|04cbb5a5-86ec-4d94-833e-a4210630b46f|37c8bafc-8b79-4ee8-87a8-943a2c9b4a74",
+          "registered dea6dee1e227 LED4 / MX35 · MX 내부 DIP LED"
+        ],
+        [
+          "pth_inside_courtyard|309480000|49130000|04cbb5a5-86ec-4d94-833e-a4210630b46f|97c50692-41a0-4b30-9258-0b3c06212b38",
+          "registered 3968ec708af1 LED4 / MX36 · MX 내부 DIP LED"
+        ],
+        [
+          "pth_inside_courtyard|309480000|68180000|04f51eb6-707d-4c18-86c8-cafb82224d3a|33861d4c-f0f0-48f9-8e6e-8d2fadcb7cee",
+          "registered 3ef180484710 LED5 / MX53 · MX 내부 DIP LED"
+        ],
+        [
+          "pth_inside_courtyard|309480000|68180000|04f51eb6-707d-4c18-86c8-cafb82224d3a|6b138c6d-5a06-4ab5-b89b-97f37d409fcf",
+          "LED5 / S52 · 2.25U 엔터 180도 조합 한정 소유자 승인(드릴 후 두 넷 연결 확인)"
+        ],
+        [
+          "pth_inside_courtyard|309480000|87230000|83061830-5e39-4ceb-ac30-10c603d0433b|f25bd627-28ad-47b5-abec-de98475b2577",
+          "registered 4373b4bc40f7 LED6 / MX74 · MX 내부 DIP LED"
+        ],
+        [
+          "pth_inside_courtyard|312020000|106280000|f93da9fe-42f5-46e7-b9e8-4d07fc984b0c|d38488de-867f-4c42-88f5-c61f7e287f6b",
+          "registered 0390bb1950cd LED7 / MX90 · MX 내부 DIP LED"
+        ],
+        [
+          "pth_inside_courtyard|312020000|106280000|f93da9fe-42f5-46e7-b9e8-4d07fc984b0c|f8b903ba-f60d-4c4f-bcfd-b305756f3fa3",
+          "registered 2eeb8fee02a6 LED7 / MX89 · MX 내부 DIP LED"
+        ],
+        [
+          "pth_inside_courtyard|312020000|30080000|6b48463c-405b-4cec-8138-84aeed991cea|649b0f84-f1f2-4a76-a515-f417186af534",
+          "registered a10f464e4140 LED2 / MX18 · MX 내부 DIP LED"
+        ],
+        [
+          "pth_inside_courtyard|312020000|49130000|d1e3d66e-7690-47ac-afc1-371dbc9c3376|37c8bafc-8b79-4ee8-87a8-943a2c9b4a74",
+          "registered 38dfd1f77aa8 LED4 / MX35 · MX 내부 DIP LED"
+        ],
+        [
+          "pth_inside_courtyard|312020000|49130000|d1e3d66e-7690-47ac-afc1-371dbc9c3376|97c50692-41a0-4b30-9258-0b3c06212b38",
+          "registered 6709f9bca1bc LED4 / MX36 · MX 내부 DIP LED"
+        ],
+        [
+          "pth_inside_courtyard|312020000|68180000|d1e97dc3-87e1-4a11-a719-9c0dca1361c2|33861d4c-f0f0-48f9-8e6e-8d2fadcb7cee",
+          "registered 2377a2f77f05 LED5 / MX53 · MX 내부 DIP LED"
+        ],
+        [
+          "pth_inside_courtyard|312020000|68180000|d1e97dc3-87e1-4a11-a719-9c0dca1361c2|6b138c6d-5a06-4ab5-b89b-97f37d409fcf",
+          "LED5 / S52 · 2.25U 엔터 180도 조합 한정 소유자 승인(드릴 후 두 넷 연결 확인)"
+        ],
+        [
+          "pth_inside_courtyard|312020000|87230000|2cdf01d2-1d3d-4d80-b1d7-bc8c82149141|f25bd627-28ad-47b5-abec-de98475b2577",
+          "registered 442977c0c02e LED6 / MX74 · MX 내부 DIP LED"
+        ],
+        [
+          "pth_inside_courtyard|313290000|19920000|aaf1670b-b7d1-4dcd-9666-a5e331a72659|242569b2-a032-472f-a43b-fda28a418ea8",
+          "registered 2d69487d0fc0 MX18 / S15 · 선택 MX와 스테빌라이저"
+        ],
+        [
+          "pth_inside_courtyard|313290000|38970000|0ced12f5-d69f-40d1-8406-d6d45a07d6ea|37c8bafc-8b79-4ee8-87a8-943a2c9b4a74",
+          "registered 358e993e9e22 MX36 / MX35 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "pth_inside_courtyard|313290000|96120000|1d38d206-f1db-42f2-bbee-3351b73ea12c|f8b903ba-f60d-4c4f-bcfd-b305756f3fa3",
+          "registered c11b6bfebc5a MX90 / MX89 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "pth_inside_courtyard|33096250|79610000|aec8a8fe-9f4e-4d74-a72c-b548f20e1694|6e8717e7-7e84-4e05-b098-e52cd47b3c60",
+          "registered 583b054cede6 MX56 / MX55 · 다른 주소의 선택 MX"
+        ],
+        [
+          "pth_inside_courtyard|33413750|68180000|9d6971c8-e97f-425e-8845-88de68a6c437|17695367-2539-4fd5-bd71-f486611fe19b",
+          "registered be496c8bbaba LED3 / MX37 · MX 내부 DIP LED"
+        ],
+        [
+          "pth_inside_courtyard|33413750|68180000|9d6971c8-e97f-425e-8845-88de68a6c437|9511e37c-c93a-48a6-bd88-dce9a528421d",
+          "registered 13735654f45c LED3 / MX38 · MX 내부 DIP LED"
+        ],
+        [
+          "pth_inside_courtyard|34683750|58020000|9d390335-7431-4758-8044-30b4539d0f18|17695367-2539-4fd5-bd71-f486611fe19b",
+          "registered 512852b5a636 MX38 / MX37 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "pth_inside_courtyard|39446250|77070000|e12f1767-b4ee-4d2c-8601-1ce103c78201|8c11e824-763a-41b9-a71e-9452dfdc971e",
+          "registered edf0dec963fb MX56 / MX57 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "pth_inside_courtyard|42621250|79610000|5daa8ac3-347f-4b1c-94dc-6bc382fe5754|7270b453-d058-4097-8d2d-898eb12a100c",
+          "registered 211af4b3f204 MX57 / MX56 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "pth_inside_courtyard|42621250|79610000|5daa8ac3-347f-4b1c-94dc-6bc382fe5754|d4ad5cce-716c-4834-b6d3-5c3e9e536a15",
+          "registered 30826d7500bc MX57 / MX58 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "pth_inside_courtyard|45002500|79610000|617239e8-b6c0-4b02-a56f-f7e9e7fd491a|8c11e824-763a-41b9-a71e-9452dfdc971e",
+          "registered 6b14c048c97a MX58 / MX57 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "pth_inside_courtyard|48971250|77070000|d1fc1c5c-6178-4311-8be9-97f6b9a39b9d|0b7bfa6d-9652-4ec4-bc14-c8ab70685d11",
+          "registered 3c87c2f5d58e MX57 / S56 · 선택 MX와 스테빌라이저"
+        ],
+        [
+          "pth_inside_courtyard|48971250|77070000|d1fc1c5c-6178-4311-8be9-97f6b9a39b9d|d4ad5cce-716c-4834-b6d3-5c3e9e536a15",
+          "registered 174e29668e90 MX57 / MX58 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "pth_inside_courtyard|51352500|77070000|518d8415-a9b4-4d4a-a8cb-423906106429|8c11e824-763a-41b9-a71e-9452dfdc971e",
+          "registered 8dc5e587cfb0 MX58 / MX57 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "solder_mask_bridge|239788750|99930000|2c0fd297-3a81-4c38-a30f-275b36e58df9|a0a9ec2d-5c9b-446b-b98b-84690140172b",
+          "registered 9fe2da36fa28 MX84 / MX85 · 다른 주소의 선택 MX"
+        ],
+        [
+          "solder_mask_bridge|24285625|80880000|f8895263-d9db-4fea-88f2-eb675e59be51|85f56219-36bd-4234-8f68-eca45c0ae01b",
+          "registered 00429118a3d1 MX54 / MX55 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "solder_mask_bridge|273126250|99930000|c7f1dfc5-d1dc-4909-90fb-d2769c1290d4|bcb3e4ba-6f52-4a7c-807a-b19012db2aa6",
+          "registered 911ac00a585c MX86 / MX87 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "solder_mask_bridge|27857500|61830000|4d66fcaa-028f-43b2-9518-0d4142dafa32|7ac1d4c9-0b8d-45b9-9de3-1329af51934d",
+          "registered d2ddf518ea62 MX37 / MX38 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "solder_mask_bridge|279714375|41589375|cc785c2f-338e-4869-a34b-b0042b8670fd|6a3e9bc1-d2c8-4845-a356-190b37fd966c",
+          "registered dce2898e97a8 S34 / MX32 · 선택 MX와 스테빌라이저"
+        ],
+        [
+          "solder_mask_bridge|282095625|41589375|cc785c2f-338e-4869-a34b-b0042b8670fd|626472d8-6fdd-4811-b007-cb59a67809f6",
+          "registered 217d43ed544c S34 / MX33 · 선택 MX와 스테빌라이저"
+        ],
+        [
+          "solder_mask_bridge|282651250|42780000|ce49c89b-f1a6-4fb1-b984-a937b6c627a8|626472d8-6fdd-4811-b007-cb59a67809f6",
+          "registered 12a57b8c4cf3 MX32 / MX33 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "solder_mask_bridge|290985625|80880000|dce2c28b-32eb-40e5-b57c-886cedaa6071|3ec66921-5219-42de-b389-85dd72571426",
+          "registered 8c5d0c9ca292 MX72 / MX73 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "solder_mask_bridge|294160625|18967500|05bd79e4-7e3c-457d-afc5-03903cf320ef|841e5f16-5630-4aac-b1b7-d06e20e02969",
+          "registered 20b95bf2f7e9 S15 / MX16 · 선택 MX와 스테빌라이저"
+        ],
+        [
+          "solder_mask_bridge|306463750|42780000|a3fba464-6f8d-44ab-a29a-119823b1ecb4|64d742eb-0e05-4ae6-87b2-044902f58719",
+          "registered 26d12c7c5765 MX35 / MX36 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "solder_mask_bridge|306463750|99930000|97a28128-26d7-40cf-aa8a-ab7007fa1aeb|7938fbac-4219-44b3-bd70-10cd080f4ae8",
+          "registered 31aa5996a500 MX89 / MX90 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "solder_mask_bridge|310146750|68846750|d9ca826d-8e97-4180-8fa1-0a3049fd3f9f|04f51eb6-707d-4c18-86c8-cafb82224d3a",
+          ""
+        ],
+        [
+          "solder_mask_bridge|311385000|69132500|d9ca826d-8e97-4180-8fa1-0a3049fd3f9f|d1e97dc3-87e1-4a11-a719-9c0dca1361c2",
+          ""
+        ],
+        [
+          "solder_mask_bridge|313210625|18967500|029a7bc2-6972-4eac-8ffc-aae58f53a52c|aaf1670b-b7d1-4dcd-9666-a5e331a72659",
+          "registered 1940cce0905d S15 / MX18 · 선택 MX와 스테빌라이저"
+        ],
+        [
+          "solder_mask_bridge|45716875|80880000|18d906e5-9b38-4b42-a5f0-97891695ad35|617239e8-b6c0-4b02-a56f-f7e9e7fd491a",
+          "registered d0383f4397fd MX57 / MX58 · 같은 COL·다이오드의 대체 MX"
+        ],
+        [
+          "solder_mask_bridge|48891875|76117500|e44d7bb7-4ef5-48bf-a8cd-e5cc441705f5|d1fc1c5c-6178-4311-8be9-97f6b9a39b9d",
+          "registered 48c2e8100777 S56 / MX57 · 선택 MX와 스테빌라이저"
+        ]
+      ],
+      "meta": {
+        "version": 2
+      },
+      "rule_severities": {
+        "annular_width": "error",
+        "clearance": "error",
+        "connection_width": "warning",
+        "copper_edge_clearance": "error",
+        "copper_sliver": "warning",
+        "courtyards_overlap": "error",
+        "creepage": "error",
+        "diff_pair_gap_out_of_range": "error",
+        "diff_pair_uncoupled_length_too_long": "error",
+        "drill_out_of_range": "error",
+        "duplicate_footprints": "warning",
+        "extra_footprint": "warning",
+        "footprint": "error",
+        "footprint_filters_mismatch": "ignore",
+        "footprint_symbol_field_mismatch": "warning",
+        "footprint_symbol_mismatch": "warning",
+        "footprint_type_mismatch": "ignore",
+        "hole_clearance": "error",
+        "hole_to_hole": "warning",
+        "holes_co_located": "warning",
+        "invalid_outline": "error",
+        "isolated_copper": "warning",
+        "item_on_disabled_layer": "error",
+        "items_not_allowed": "error",
+        "length_out_of_range": "error",
+        "lib_footprint_issues": "warning",
+        "lib_footprint_mismatch": "warning",
+        "malformed_courtyard": "error",
+        "microvia_drill_out_of_range": "error",
+        "mirrored_text_on_front_layer": "warning",
+        "missing_courtyard": "ignore",
+        "missing_footprint": "warning",
+        "missing_tuning_profile": "warning",
+        "net_conflict": "warning",
+        "nonmirrored_text_on_back_layer": "warning",
+        "npth_inside_courtyard": "error",
+        "padstack": "warning",
+        "pth_inside_courtyard": "error",
+        "shorting_items": "error",
+        "silk_edge_clearance": "ignore",
+        "silk_over_copper": "ignore",
+        "silk_overlap": "ignore",
+        "skew_out_of_range": "error",
+        "solder_mask_bridge": "error",
+        "starved_thermal": "error",
+        "text_height": "warning",
+        "text_on_edge_cuts": "error",
+        "text_thickness": "warning",
+        "through_hole_pad_without_hole": "error",
+        "too_many_vias": "error",
+        "track_angle": "error",
+        "track_dangling": "warning",
+        "track_not_centered_on_via": "ignore",
+        "track_on_post_machined_layer": "error",
+        "track_segment_length": "error",
+        "track_width": "error",
+        "tracks_crossing": "error",
+        "tuning_profile_track_geometries": "ignore",
+        "unconnected_items": "error",
+        "unresolved_variable": "error",
+        "via_dangling": "warning",
+        "zones_intersect": "error"
+      },
+      "rules": {
+        "max_error": 0.005,
+        "min_clearance": 0.0,
+        "min_connection": 0.0,
+        "min_copper_edge_clearance": 0.5,
+        "min_groove_width": 0.0,
+        "min_hole_clearance": 0.25,
+        "min_hole_to_hole": 0.25,
+        "min_microvia_diameter": 0.2,
+        "min_microvia_drill": 0.1,
+        "min_resolved_spokes": 2,
+        "min_silk_clearance": 0.0,
+        "min_text_height": 0.8,
+        "min_text_thickness": 0.08,
+        "min_through_hole_diameter": 0.3,
+        "min_track_width": 0.2,
+        "min_via_annular_width": 0.1,
+        "min_via_diameter": 0.5,
+        "solder_mask_to_copper_clearance": 0.0,
+        "use_height_for_length_calcs": true
+      },
+      "teardrop_options": [
+        {
+          "td_onpthpad": true,
+          "td_onroundshapesonly": false,
+          "td_onsmdpad": true,
+          "td_ontrackend": false,
+          "td_onvia": true
+        }
+      ],
+      "teardrop_parameters": [
+        {
+          "td_allow_use_two_tracks": true,
+          "td_curve_segcount": 0,
+          "td_height_ratio": 1.0,
+          "td_length_ratio": 0.5,
+          "td_maxheight": 2.0,
+          "td_maxlen": 1.0,
+          "td_on_pad_in_zone": false,
+          "td_target_name": "td_round_shape",
+          "td_width_to_size_filter_ratio": 0.9
+        },
+        {
+          "td_allow_use_two_tracks": true,
+          "td_curve_segcount": 0,
+          "td_height_ratio": 1.0,
+          "td_length_ratio": 0.5,
+          "td_maxheight": 2.0,
+          "td_maxlen": 1.0,
+          "td_on_pad_in_zone": false,
+          "td_target_name": "td_rect_shape",
+          "td_width_to_size_filter_ratio": 0.9
+        },
+        {
+          "td_allow_use_two_tracks": true,
+          "td_curve_segcount": 0,
+          "td_height_ratio": 1.0,
+          "td_length_ratio": 0.5,
+          "td_maxheight": 2.0,
+          "td_maxlen": 1.0,
+          "td_on_pad_in_zone": false,
+          "td_target_name": "td_track_end",
+          "td_width_to_size_filter_ratio": 0.9
+        }
+      ],
+      "track_widths": [],
+      "tuning_pattern_settings": {
+        "diff_pair_defaults": {
+          "corner_radius_percentage": 80,
+          "corner_style": 1,
+          "max_amplitude": 1.0,
+          "min_amplitude": 0.2,
+          "single_sided": false,
+          "spacing": 1.0
+        },
+        "diff_pair_skew_defaults": {
+          "corner_radius_percentage": 80,
+          "corner_style": 1,
+          "max_amplitude": 1.0,
+          "min_amplitude": 0.2,
+          "single_sided": false,
+          "spacing": 0.6
+        },
+        "single_track_defaults": {
+          "corner_radius_percentage": 80,
+          "corner_style": 1,
+          "max_amplitude": 1.0,
+          "min_amplitude": 0.2,
+          "single_sided": false,
+          "spacing": 0.6
+        }
+      },
+      "via_dimensions": [],
+      "zones_allow_external_fillets": false
+    },
+    "ipc2581": {
+      "bom_rev": "",
+      "dist": "",
+      "distpn": "",
+      "internal_id": "",
+      "mfg": "",
+      "mpn": "",
+      "sch_revision": ""
+    },
+    "layer_pairs": [],
+    "layer_presets": [],
+    "viewports": []
+  },
+  "boards": [],
+  "component_class_settings": {
+    "assignments": [],
+    "meta": {
+      "version": 0
+    },
+    "sheet_component_classes": {
+      "enabled": false
+    }
+  },
+  "cvpcb": {
+    "equivalence_files": []
+  },
+  "erc": {
+    "erc_exclusions": [],
+    "meta": {
+      "version": 0
+    },
+    "pin_map": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        2,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        2,
+        2,
+        2,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        2,
+        1,
+        1,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        2,
+        1,
+        2,
+        0,
+        0,
+        1,
+        0,
+        2,
+        2,
+        2,
+        2
+      ],
+      [
+        0,
+        2,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        2,
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        2,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        2,
+        0,
+        0,
+        2
+      ],
+      [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    ],
+    "rule_severities": {
+      "bus_definition_conflict": "error",
+      "bus_entry_needed": "error",
+      "bus_to_bus_conflict": "error",
+      "bus_to_net_conflict": "error",
+      "different_unit_footprint": "error",
+      "different_unit_net": "error",
+      "duplicate_reference": "error",
+      "duplicate_sheet_names": "error",
+      "endpoint_off_grid": "warning",
+      "extra_units": "error",
+      "field_name_whitespace": "warning",
+      "footprint_filter": "ignore",
+      "footprint_link_issues": "warning",
+      "four_way_junction": "ignore",
+      "global_label_dangling": "warning",
+      "ground_pin_not_ground": "warning",
+      "hier_label_mismatch": "error",
+      "isolated_pin_label": "warning",
+      "label_dangling": "error",
+      "label_multiple_wires": "warning",
+      "lib_symbol_issues": "warning",
+      "lib_symbol_mismatch": "warning",
+      "missing_bidi_pin": "warning",
+      "missing_input_pin": "warning",
+      "missing_power_pin": "error",
+      "missing_unit": "warning",
+      "multiple_net_names": "warning",
+      "net_not_bus_member": "warning",
+      "no_connect_connected": "warning",
+      "no_connect_dangling": "warning",
+      "pin_not_connected": "error",
+      "pin_not_driven": "error",
+      "pin_to_pin": "warning",
+      "power_pin_not_driven": "error",
+      "same_local_global_label": "warning",
+      "similar_label_and_power": "warning",
+      "similar_labels": "warning",
+      "similar_power": "warning",
+      "simulation_model_issue": "ignore",
+      "single_global_label": "ignore",
+      "stacked_pin_name": "warning",
+      "unannotated": "error",
+      "unconnected_wire_endpoint": "warning",
+      "undefined_netclass": "error",
+      "unit_value_mismatch": "error",
+      "unresolved_variable": "error",
+      "wire_dangling": "error"
+    }
+  },
+  "libraries": {
+    "pinned_footprint_libs": [],
+    "pinned_symbol_libs": [
+      "Library",
+      "MyFi-Library",
+      "My-Fi Symbols"
+    ]
+  },
+  "meta": {
+    "filename": "MF65-ShiftSide.kicad_pro",
+    "version": 3
+  },
+  "net_settings": {
+    "classes": [
+      {
+        "bus_width": 12,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "Default",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 2147483647,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.3,
+        "tuning_profile": "",
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "wire_width": 6
+      }
+    ],
+    "meta": {
+      "version": 5
+    },
+    "net_colors": null,
+    "netclass_assignments": null,
+    "netclass_patterns": []
+  },
+  "pcbnew": {
+    "last_paths": {
+      "idf": "",
+      "netlist": "",
+      "plot": "",
+      "specctra_dsn": "",
+      "vrml": ""
+    },
+    "page_layout_descr_file": ""
+  },
+  "schematic": {
+    "annotate_start_num": 0,
+    "annotation": {
+      "method": 0,
+      "sort_order": 0
+    },
+    "bom_export_filename": "${PROJECTNAME}.csv",
+    "bom_fmt_presets": [],
+    "bom_fmt_settings": {
+      "field_delimiter": ",",
+      "keep_line_breaks": false,
+      "keep_tabs": false,
+      "name": "CSV",
+      "ref_delimiter": ",",
+      "ref_range_delimiter": "",
+      "string_delimiter": "\""
+    },
+    "bom_presets": [],
+    "bom_settings": {
+      "exclude_dnp": false,
+      "fields_ordered": [
+        {
+          "group_by": false,
+          "label": "Reference",
+          "name": "Reference",
+          "show": true
+        },
+        {
+          "group_by": false,
+          "label": "Qty",
+          "name": "${QUANTITY}",
+          "show": true
+        },
+        {
+          "group_by": true,
+          "label": "Value",
+          "name": "Value",
+          "show": true
+        },
+        {
+          "group_by": true,
+          "label": "DNP",
+          "name": "${DNP}",
+          "show": true
+        },
+        {
+          "group_by": true,
+          "label": "Exclude from BOM",
+          "name": "${EXCLUDE_FROM_BOM}",
+          "show": true
+        },
+        {
+          "group_by": true,
+          "label": "Exclude from Board",
+          "name": "${EXCLUDE_FROM_BOARD}",
+          "show": true
+        },
+        {
+          "group_by": true,
+          "label": "Footprint",
+          "name": "Footprint",
+          "show": true
+        },
+        {
+          "group_by": false,
+          "label": "Datasheet",
+          "name": "Datasheet",
+          "show": true
+        }
+      ],
+      "filter_string": "",
+      "group_symbols": true,
+      "include_excluded_from_bom": true,
+      "name": "Default Editing",
+      "sort_asc": true,
+      "sort_field": "참조"
+    },
+    "bus_aliases": {},
+    "connection_grid_size": 50.0,
+    "drawing": {
+      "dashed_lines_dash_length_ratio": 12.0,
+      "dashed_lines_gap_length_ratio": 3.0,
+      "default_line_thickness": 6.0,
+      "default_text_size": 50.0,
+      "field_names": [],
+      "hop_over_size_choice": 0,
+      "intersheets_ref_own_page": false,
+      "intersheets_ref_prefix": "",
+      "intersheets_ref_short": false,
+      "intersheets_ref_show": false,
+      "intersheets_ref_suffix": "",
+      "junction_size_choice": 3,
+      "label_size_ratio": 0.375,
+      "operating_point_overlay_i_precision": 3,
+      "operating_point_overlay_i_range": "~A",
+      "operating_point_overlay_v_precision": 3,
+      "operating_point_overlay_v_range": "~V",
+      "overbar_offset_ratio": 1.23,
+      "pin_symbol_size": 25.0,
+      "text_offset_ratio": 0.15
+    },
+    "legacy_lib_dir": "",
+    "legacy_lib_list": [],
+    "meta": {
+      "version": 1
+    },
+    "net_format_name": "",
+    "page_layout_descr_file": "",
+    "plot_directory": "",
+    "reuse_designators": true,
+    "space_save_all_events": true,
+    "spice_current_sheet_as_root": false,
+    "spice_external_command": "spice \"%I\"",
+    "spice_model_current_sheet_as_root": true,
+    "spice_save_all_currents": false,
+    "spice_save_all_dissipations": false,
+    "spice_save_all_voltages": false,
+    "subpart_first_id": 65,
+    "subpart_id_separator": 0,
+    "top_level_sheets": [
+      {
+        "filename": "MF65-ShiftSide.kicad_sch",
+        "name": "MF65-ShiftSide",
+        "uuid": "aabc4eae-f93d-41e6-be18-9ccb08f4559b"
+      }
+    ],
+    "used_designators": "",
+    "variants": []
+  },
+  "sheets": [
+    [
+      "aabc4eae-f93d-41e6-be18-9ccb08f4559b",
+      "MF65-ShiftSide"
+    ]
+  ],
+  "text_variables": {},
+  "tuning_profiles": {
+    "meta": {
+      "version": 0
+    },
+    "tuning_profiles_impedance_geometric": []
+  }
+}
