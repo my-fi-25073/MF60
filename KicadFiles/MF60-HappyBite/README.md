@@ -6,4 +6,4 @@
 
 ## Render
 
-![MF60-HappyBite PCB, front, back and angled views](https://cdn.jsdelivr.net/gh/my-fi-25073/MF60@de4befc6c7dfb01a19c221e2f85565b23d73a0b8/images/MF60-HappyBite-render.png)
+![MF60-HappyBite PCB, front, back and angled views](https://cdn.jsdelivr.net/gh/my-fi-25073/MF60@940e4657a1f8bfe19ab40f4ff4780023987fb54c/images/MF60-HappyBite-render.png)
