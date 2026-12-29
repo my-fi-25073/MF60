@@ -6,8 +6,8 @@
 
 #include "os_detection.h"
 
-// R9..R14 feed the anodes. Turn the previous LED off before driving the next.
-static const pin_t layer_leds[] = {A15, B12, B6, A3, A2, B7};
+// LED1..LED6 show layers 0..5. R9..R14 feed the anodes. Turn the previous LED off before driving the next.
+static const pin_t layer_leds[] = {A10, B11, B2, A1, B4, B3};
 static bool leds_ready;
 static bool leds_suspended;
 
