@@ -16832,7 +16832,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/56ee7a8aaa8e7d5af9b0640b00fc6bb3.pdf?productCode=C2894897"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/9e56b777c022540fcce7c7f67825f55e.pdf?productCode=C165948"
 			(at 367.03 204.47 0)
 			(hide yes)
 			(show_name no)
@@ -16854,7 +16854,7 @@
 				)
 			)
 		)
-		(property "MPN" "HC-TYPE-C-16P-01A"
+		(property "MPN" "TYPE-C-31-M-12"
 			(at 363.22 204.47 0)
 			(hide yes)
 			(show_name no)
@@ -16865,7 +16865,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "HCTL"
+		(property "Manufacturer" "Korean Hroparts Elec"
 			(at 367.03 204.47 0)
 			(hide yes)
 			(show_name no)
@@ -16876,7 +16876,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2894897"
+		(property "LCSC" "C165948"
 			(at 367.03 204.47 0)
 			(hide yes)
 			(show_name no)
@@ -17939,7 +17939,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/9d9b76789af5b670db8e123c61b358b0.pdf?productCode=C5148692"
+		(property "Datasheet" "https://product.torexsemi.com/system/files/series/xc6206.pdf"
 			(at 237.49 261.62 0)
 			(hide yes)
 			(show_name no)
@@ -17961,7 +17961,7 @@
 				)
 			)
 		)
-		(property "MPN" "XC6206P332MR"
+		(property "MPN" "XC6206P332MR-G"
 			(at 237.49 261.62 0)
 			(hide yes)
 			(show_name no)
@@ -17972,7 +17972,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "HXY MOSFET"
+		(property "Manufacturer" "TOREX"
 			(at 237.49 261.62 0)
 			(hide yes)
 			(show_name no)
@@ -17983,7 +17983,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C5148692"
+		(property "LCSC" "C5446"
 			(at 237.49 261.62 0)
 			(hide yes)
 			(show_name no)
@@ -18005,7 +18005,7 @@
 				)
 			)
 		)
-		(property "Rating" "3.3V 300mA VIN max 8V"
+		(property "Rating" "3.3V 200mA VIN max 6V"
 			(at 237.49 261.62 0)
 			(hide yes)
 			(show_name no)
