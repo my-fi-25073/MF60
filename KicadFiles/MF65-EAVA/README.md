@@ -6,4 +6,4 @@
 
 ## Render
 
-![MF65-EAVA PCB, front, back and angled views](https://cdn.jsdelivr.net/gh/my-fi-25073/MF65@9260d1f9d53529bb66267c3e32713d9e076f652e/images/MF65-EAVA-render.png)
+![MF65-EAVA PCB, front, back and angled views](https://cdn.jsdelivr.net/gh/my-fi-25073/MF65@8d33d15c054b18816bb98fe73b22fa242b9d7a8a/images/MF65-EAVA-render.png)
