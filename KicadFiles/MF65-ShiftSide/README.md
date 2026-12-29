@@ -6,4 +6,4 @@
 
 ## Render
 
-![MF65-ShiftSide PCB, front, back and angled views](https://cdn.jsdelivr.net/gh/my-fi-25073/MF65@4e4eb7001a7bbcf8d250000268f7fd0165e1cf38/images/MF65-ShiftSide-render.png)
+![MF65-ShiftSide PCB, front, back and angled views](https://cdn.jsdelivr.net/gh/my-fi-25073/MF65@9260d1f9d53529bb66267c3e32713d9e076f652e/images/MF65-ShiftSide-render.png)
