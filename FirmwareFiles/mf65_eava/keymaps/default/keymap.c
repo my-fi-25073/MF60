@@ -15,6 +15,48 @@ enum my_keymap_layers {
 };
 
 #define LOWER MO(LAYER_LOWER)
+
+// Active-high DIP indicators. PMW3360 illumination is independent.
+#define ESC_INDICATOR B4
+#define CAPS_INDICATOR B5
+#define SIDE_INDICATOR B6
+
+static bool indicators_asleep;
+
+static void update_indicators(layer_state_t layers, bool caps) {
+    const layer_state_t function_layers = (1U << LAYER_LOWER) | (1U << LAYER_RAISE) |
+                                          (1U << LAYER_EXTRA) | (1U << LAYER_EXTRA2);
+    gpio_write_pin(ESC_INDICATOR, !indicators_asleep && (layers & function_layers));
+    gpio_write_pin(CAPS_INDICATOR, !indicators_asleep && caps);
+    gpio_write_pin(SIDE_INDICATOR, !indicators_asleep && (layers & (1U << LAYER_POINTER)));
+}
+
+void keyboard_post_init_user(void) {
+    gpio_set_pin_output(ESC_INDICATOR);
+    gpio_set_pin_output(CAPS_INDICATOR);
+    gpio_set_pin_output(SIDE_INDICATOR);
+    update_indicators(layer_state, host_keyboard_led_state().caps_lock);
+}
+
+bool led_update_user(led_t state) {
+    update_indicators(layer_state, state.caps_lock);
+    return true;
+}
+
+layer_state_t layer_state_set_user(layer_state_t state) {
+    update_indicators(state, host_keyboard_led_state().caps_lock);
+    return state;
+}
+
+void suspend_power_down_user(void) {
+    indicators_asleep = true;
+    update_indicators(0, false);
+}
+
+void suspend_wakeup_init_user(void) {
+    indicators_asleep = false;
+    update_indicators(layer_state, host_keyboard_led_state().caps_lock);
+}
 #define RAISE MO(LAYER_RAISE)
 #define POINT MO(LAYER_POINTER)
 #define EXTRA1 MO(LAYER_EXTRA)
@@ -110,45 +152,45 @@ float mouse_accumulated_y = 0.f;
 
 const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
     [0] = LAYOUT(
-        KC_ESC,  KC_1,    KC_2,    KC_3,    KC_4,    KC_5,    KC_6,    KC_7,    KC_8,    KC_9,    KC_0,    KC_BSLS, KC_GRV,  
-        KC_TAB,  KC_Q,    KC_W,    KC_E,    KC_R,    KC_T,    KC_Y,    KC_U,    KC_I,    KC_O,    KC_P,             KC_BSPC, 
-        MC_LCMD, KC_A,    KC_S,    KC_D,    KC_F,    KC_G,    KC_H,    KC_J,    KC_K,    KC_L,    KC_SCLN,           KC_ENT, 
-        EXTRA2,  KC_LSFT, KC_Z,    KC_X,    KC_C,    KC_V,    KC_B,    KC_N,    KC_M,    LO_COMM, RA_DOT,  KC_RSFT,          POINT,   MS_BTN3, MS_BTN2, 
+        KC_ESC,  KC_1,    KC_2,    KC_3,    KC_4,    KC_5,    KC_6,    KC_7,    KC_8,    KC_9,    KC_0,    KC_BSLS, KC_GRV,
+        KC_TAB,  KC_Q,    KC_W,    KC_E,    KC_R,    KC_T,    KC_Y,    KC_U,    KC_I,    KC_O,    KC_P,             KC_BSPC,
+        MC_LCMD, KC_A,    KC_S,    KC_D,    KC_F,    KC_G,    KC_H,    KC_J,    KC_K,    KC_L,    KC_SCLN,           KC_ENT,
+        EXTRA2,  KC_LSFT, KC_Z,    KC_X,    KC_C,    KC_V,    KC_B,    KC_N,    KC_M,    LO_COMM, RA_DOT,  KC_RSFT,          POINT,   MS_BTN3, MS_BTN2,
         EXTRA1,  LOWER,   KC_LALT,                   KC_SPC,  KC_SPC,           KC_SPC,           MC_LCTL, RAISE,            MS_BTN1, DRG_SCR, EXTRA2
     ),
     [1] = LAYOUT(
-        KC_ESC,  XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, 
-        KC_TAB,  XXXXXXX, KC_7,    KC_8,    KC_9,    KC_0,    KC_GRV,  KC_MINS, KC_EQL,  KC_LBRC, KC_RBRC,          KC_BSLS, 
-        MC_LCMD, XXXXXXX, KC_4,    KC_5,    KC_6,    XXXXXXX, KC_LEFT, KC_DOWN, KC_UP,   KC_RGHT, XXXXXXX,          KC_QUOT, 
-        _______, KC_LSFT, XXXXXXX, KC_1,    KC_2,    KC_3,    XXXXXXX, KC_HOME, KC_PGDN, KC_PGUP, KC_END,  KC_RSFT,          _______, _______, _______, 
+        KC_ESC,  XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX,
+        KC_TAB,  XXXXXXX, KC_7,    KC_8,    KC_9,    KC_0,    KC_GRV,  KC_MINS, KC_EQL,  KC_LBRC, KC_RBRC,          KC_BSLS,
+        MC_LCMD, XXXXXXX, KC_4,    KC_5,    KC_6,    XXXXXXX, KC_LEFT, KC_DOWN, KC_UP,   KC_RGHT, XXXXXXX,          KC_QUOT,
+        _______, KC_LSFT, XXXXXXX, KC_1,    KC_2,    KC_3,    XXXXXXX, KC_HOME, KC_PGDN, KC_PGUP, KC_END,  KC_RSFT,          _______, _______, _______,
         _______, _______, KC_LALT,                   _______, _______,          _______,          MC_LCTL, _______,          _______, _______, _______
     ),
     [2] = LAYOUT(
-        KC_ESC,  XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, 
-        KC_TAB,  XXXXXXX, KC_F7,   KC_F8,   KC_F9,   KC_F10,  XXXXXXX, XXXXXXX, KC_INS,  XXXXXXX, OS_PSCR,          KC_DEL, 
-        MC_LCMD, XXXXXXX, KC_F4,   KC_F5,   KC_F6,   KC_F11,  XXXXXXX, KC_RCTL, KC_RSFT, OS_LANG, KC_RGUI,          XXXXXXX, 
-        _______, KC_LSFT, XXXXXXX, KC_F1,   KC_F2,   KC_F3,   KC_F12,  XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, KC_RSFT,          _______, _______, _______, 
+        KC_ESC,  XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX,
+        KC_TAB,  XXXXXXX, KC_F7,   KC_F8,   KC_F9,   KC_F10,  XXXXXXX, XXXXXXX, KC_INS,  XXXXXXX, OS_PSCR,          KC_DEL,
+        MC_LCMD, XXXXXXX, KC_F4,   KC_F5,   KC_F6,   KC_F11,  XXXXXXX, KC_RCTL, KC_RSFT, OS_LANG, KC_RGUI,          XXXXXXX,
+        _______, KC_LSFT, XXXXXXX, KC_F1,   KC_F2,   KC_F3,   KC_F12,  XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, KC_RSFT,          _______, _______, _______,
         _______, _______, KC_LALT,                   _______, _______,          _______,          MC_LCTL, _______,          _______, _______, _______
     ),
     [3] = LAYOUT(
-        XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, 
-        KC_ESC,  XXXXXXX, GO_UP,   XXXXXXX, VC_FLDR, VC_UFDR, QK_RBT,  QK_BOOT, EE_CLR,  XXXXXXX, XXXXXXX,          KC_DEL, 
-        MC_LCMD, GO_LEFT, XXXXXXX, GO_RGHT, VC_FLDA, VC_UFDA, WO_LEFT, XXXXXXX, XXXXXXX, WO_RGHT, XXXXXXX,          XXXXXXX, 
-        _______, KC_LSFT, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, VS_BRCK, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, KC_RSFT,          _______, _______, _______, 
+        XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX,
+        KC_ESC,  XXXXXXX, GO_UP,   XXXXXXX, VC_FLDR, VC_UFDR, QK_RBT,  QK_BOOT, EE_CLR,  XXXXXXX, XXXXXXX,          KC_DEL,
+        MC_LCMD, GO_LEFT, XXXXXXX, GO_RGHT, VC_FLDA, VC_UFDA, WO_LEFT, XXXXXXX, XXXXXXX, WO_RGHT, XXXXXXX,          XXXXXXX,
+        _______, KC_LSFT, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, VS_BRCK, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, KC_RSFT,          _______, _______, _______,
         _______, _______, KC_LALT,                   _______, _______,          _______,          MC_LCTL, _______,          _______, _______, _______
     ),
     [4] = LAYOUT(
-        XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, 
-        KC_ESC,  XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, KC_GRV,  KC_MINS, KC_EQL,  KC_LBRC, KC_RBRC,          KC_BSLS, 
-        MC_LCMD, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, KC_SCLN,          KC_QUOT, 
-        _______, KC_LSFT, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, KC_COMM, KC_DOT,  KC_SLSH,          _______, _______, _______, 
+        XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX,
+        KC_ESC,  XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, KC_GRV,  KC_MINS, KC_EQL,  KC_LBRC, KC_RBRC,          KC_BSLS,
+        MC_LCMD, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, KC_SCLN,          KC_QUOT,
+        _______, KC_LSFT, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, KC_COMM, KC_DOT,  KC_SLSH,          _______, _______, _______,
         _______, _______, KC_LALT,                   _______, _______,          _______,          MC_LCTL, _______,          _______, _______, _______
     ),
     [5] = LAYOUT(
-        XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, 
-        XXXXXXX, XXXXXXX, SH____7, SH____8, SH____9, SH____0, SH__GRV, SH_MINS, SH__EQL, SH_LBRC, SH_RBRC,          SH_BSLS, 
-        MC_LCMD, XXXXXXX, SH____4, SH____5, SH____6, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, SH_SCLN,          SH_QUOT, 
-        _______, KC_LSFT, XXXXXXX, SH____1, SH____2, SH____3, XXXXXXX, XXXXXXX, XXXXXXX, SH_COMM, SH_DOT,  SH_SLSH,          _______, _______, _______, 
+        XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX,
+        XXXXXXX, XXXXXXX, SH____7, SH____8, SH____9, SH____0, SH__GRV, SH_MINS, SH__EQL, SH_LBRC, SH_RBRC,          SH_BSLS,
+        MC_LCMD, XXXXXXX, SH____4, SH____5, SH____6, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, SH_SCLN,          SH_QUOT,
+        _______, KC_LSFT, XXXXXXX, SH____1, SH____2, SH____3, XXXXXXX, XXXXXXX, XXXXXXX, SH_COMM, SH_DOT,  SH_SLSH,          _______, _______, _______,
         _______, _______, KC_LALT,                   _______, _______,          _______,          MC_LCTL, _______,          _______, _______, _______
     )
 };

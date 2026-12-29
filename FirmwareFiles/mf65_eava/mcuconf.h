@@ -16,9 +16,14 @@
 
 #pragma once
 
-// Match to the data sheet & schematics
-#define HAL_USE_SPI TRUE
-#define SPI_USE_WAIT TRUE
-#define SPI_SELECT_MODE SPI_SELECT_MODE_PAD
+#include_next <mcuconf.h>
 
-#include_next <halconf.h>
+// Match to the data sheet & schematics
+#undef SPI_DRIVER
+#define SPI_DRIVER SPID1
+
+#undef STM32_SPI_USE_SPI1
+#define STM32_SPI_USE_SPI1 TRUE
+
+#undef STM32_SPI_USE_SPI2
+#define STM32_SPI_USE_SPI2 FALSE

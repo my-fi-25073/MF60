@@ -6,7 +6,7 @@
 // https://www.st.com/resource/en/datasheet/stm32f072cb.pdf
 // 38 page
 
-//  PA4 - GPIO (CS)
+//  PC13 - GPIO (CS)
 //  PA6 - SPI1_MISO
 //  PA7 - SPI1_MOSI
 //  PA5 - SPI1_SCK
@@ -15,7 +15,7 @@
 #define SPI_MISO_PAL_MODE 0
 #define SPI_MOSI_PAL_MODE 0
 
-#define PMW33XX_CS_PIN A4 // SPI CS pin.
+#define PMW33XX_CS_PIN C13 // SPI CS pin.
 #define SPI_SCK_PIN A5
 #define SPI_MISO_PIN A6
 #define SPI_MOSI_PIN A7
@@ -45,5 +45,4 @@
 // ADD4 - A1
 // ADD5 - C14
 // ADD6 - A2
-// ADD7 - C13
-
+// ADD7 - C13 (used for PMW33XX_CS_PIN)
