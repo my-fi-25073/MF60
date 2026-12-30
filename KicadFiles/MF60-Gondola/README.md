@@ -7,3 +7,7 @@
 ## Render
 
 ![MF60-Gondola PCB, front, back and angled views](https://cdn.jsdelivr.net/gh/my-fi-25073/MF60@32e3c7bc85f4f6218830dea4defd028b28963668/images/MF60-Gondola-render.png)
+
+## 3D models
+
+Trackball holder and covers: [MF-Trackball](https://github.com/my-fi-25073/MF-Trackball)
