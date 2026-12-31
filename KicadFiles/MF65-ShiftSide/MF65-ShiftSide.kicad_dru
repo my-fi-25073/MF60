@@ -1,0 +1,20 @@
+(version 1)
+
+# S52 / LED5: rear solder mask bridges only. Approved by the board owner on 2026-12-29.
+# KiCad 10.0.3 leaves the layer out of the solder_mask_bridge exclusion key, so the front and
+# rear markers of this pair share one key, and one key excludes only one marker. The front
+# markers use the individual exclusions in the .kicad_pro file; the rear ones need these rules.
+# KiCad skips a bridge only when both items are ignored: the S52 hole is evaluated on B.Cu and
+# the LED5 pads on B.Mask. S52 or LED5 against any other footprint is still checked.
+
+(rule "S52-LED5 rear mask bridge, S52 side"
+    (layer "B.Cu")
+    (condition "A.Type == 'Pad' && A.memberOfFootprint('S52')")
+    (constraint bridged_mask)
+    (severity ignore))
+
+(rule "S52-LED5 rear mask bridge, LED5 side"
+    (layer "B.Mask")
+    (condition "A.Type == 'Pad' && A.memberOfFootprint('LED5')")
+    (constraint bridged_mask)
+    (severity ignore))

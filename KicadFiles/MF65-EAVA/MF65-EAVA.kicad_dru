@@ -1,0 +1,5 @@
+(version 1)
+
+(rule "TrackballHolder_34mm sensor aperture"
+    (condition "A.Type == 'Pad' && A.memberOfFootprint('My-Fi Footprints:TrackballHolder_34mm') && A.Size_X == 1.25mm && A.Size_Y == 1.25mm && A.Hole_Size_X == 0.75mm && A.Hole_Size_Y == 0.75mm && B.Layer == 'Edge.Cuts' && B.memberOfFootprint('My-Fi Footprints:TrackballHolder_34mm')")
+    (constraint edge_clearance (min 0.375mm)))
