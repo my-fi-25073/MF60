@@ -2,6 +2,7 @@
 
 The QMK firmware in this directory is distributed under the GNU General Public License. Individual files retain their copyright and license notices.
 
+- MF60-730 [keyboard code](mf60_730/mf60_730.c), [config.h](mf60_730/config.h), [mcuconf.h](mf60_730/mcuconf.h) and [default keymap](mf60_730/keymaps/default/keymap.c) — `GPL-2.0-or-later`
 - Gondola v2 keymaps ([default](mf60_gondola_v2/keymaps/default/keymap.c), [via](mf60_gondola_v2/keymaps/via/keymap.c)) — `GPL-2.0-or-later`
 - Gondola v2 [halconf.h](mf60_gondola_v2/halconf.h) and [mcuconf.h](mf60_gondola_v2/mcuconf.h) — `GPL-3.0-or-later`
 - [MF65-EAVA default keymap](mf65_eava/keymaps/default/keymap.c) — `GPL-2.0-or-later`
